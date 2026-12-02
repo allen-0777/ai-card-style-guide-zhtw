@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 77 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 89 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,7 +8,7 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 77，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 89，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
@@ -158,6 +158,26 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="samples-html/77-bookshelf-spines.jpg"><img src="thumbs/77-bookshelf-spines.jpg" width="100%" alt="77 書架書脊風"></a><br><sub>77 書架書脊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/78-curve-journey.jpg"><img src="thumbs/78-curve-journey.jpg" width="100%" alt="78 曲線旅程標註風"></a><br><sub>78 曲線旅程標註風</sub></td>
+<td align="center" width="33%"><a href="samples-html/79-ranked-bars.jpg"><img src="thumbs/79-ranked-bars.jpg" width="100%" alt="79 橫條排行資料圖風"></a><br><sub>79 橫條排行資料圖風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/80-snakes-ladders.jpg"><img src="thumbs/80-snakes-ladders.jpg" width="100%" alt="80 蛇梯棋風"></a><br><sub>80 蛇梯棋風</sub></td>
+<td align="center" width="33%"><a href="samples-html/81-film-strips.jpg"><img src="thumbs/81-film-strips.jpg" width="100%" alt="81 底片連拍風"></a><br><sub>81 底片連拍風</sub></td>
+<td align="center" width="33%"><a href="samples-html/82-nine-grid-wall.jpg"><img src="thumbs/82-nine-grid-wall.jpg" width="100%" alt="82 九宮格要點牆風"></a><br><sub>82 九宮格要點牆風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/83-case-file.jpg"><img src="thumbs/83-case-file.jpg" width="100%" alt="83 調查卷宗風"></a><br><sub>83 調查卷宗風</sub></td>
+<td align="center" width="33%"><a href="samples-html/84-y2k-chrome-bubbles.jpg"><img src="thumbs/84-y2k-chrome-bubbles.jpg" width="100%" alt="84 Y2K 鉻泡泡風"></a><br><sub>84 Y2K 鉻泡泡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/85-rubber-stamp-field-note.jpg"><img src="thumbs/85-rubber-stamp-field-note.jpg" width="100%" alt="85 橡皮章田野筆記風"></a><br><sub>85 橡皮章田野筆記風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/86-pixel-glitch-title.jpg"><img src="thumbs/86-pixel-glitch-title.jpg" width="100%" alt="86 像素斷裂標題風"></a><br><sub>86 像素斷裂標題風</sub></td>
+<td align="center" width="33%"><a href="samples-html/87-whiteboard-system.jpg"><img src="thumbs/87-whiteboard-system.jpg" width="100%" alt="87 手繪系統白板風"></a><br><sub>87 手繪系統白板風</sub></td>
+<td align="center" width="33%"><a href="samples-html/88-pyramid-venn.jpg"><img src="thumbs/88-pyramid-venn.jpg" width="100%" alt="88 金字塔與韋恩風"></a><br><sub>88 金字塔與韋恩風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/89-paper-craft-topdown.jpg"><img src="thumbs/89-paper-craft-topdown.jpg" width="100%" alt="89 桌面紙藝俯拍風"></a><br><sub>89 桌面紙藝俯拍風</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
