@@ -30,44 +30,44 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="samples-html/01-blue-cream.jpg"><img src="thumbs/01-blue-cream.jpg" width="100%" alt="01 藍奶油概念圖風"></a><br><sub>01 藍奶油概念圖風<br><a href="samples/01-blue-cream.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/02-concept-card.jpg"><img src="thumbs/02-concept-card.jpg" width="100%" alt="02 概念卡風"></a><br><sub>02 概念卡風<br><a href="samples/02-concept-card.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/03-situation-card.jpg"><img src="thumbs/03-situation-card.jpg" width="100%" alt="03 情境卡風"></a><br><sub>03 情境卡風<br><a href="samples/03-situation-card.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/01-blue-cream.jpg"><img src="thumbs/01-blue-cream.jpg" width="100%" alt="01 藍奶油概念圖風"></a><br><sub>01 藍奶油概念圖風</sub></td>
+<td align="center" width="33%"><a href="samples-html/02-concept-card.jpg"><img src="thumbs/02-concept-card.jpg" width="100%" alt="02 概念卡風"></a><br><sub>02 概念卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/03-situation-card.jpg"><img src="thumbs/03-situation-card.jpg" width="100%" alt="03 情境卡風"></a><br><sub>03 情境卡風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/04-dark-photo.jpg"><img src="thumbs/04-dark-photo.jpg" width="100%" alt="04 暗底照片風"></a><br><sub>04 暗底照片風<br><a href="samples/04-dark-photo.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/05-big-title-serif.jpg"><img src="thumbs/05-big-title-serif.jpg" width="100%" alt="05 超大標題斜體襯線風"></a><br><sub>05 超大標題斜體襯線風<br><a href="samples/05-big-title-serif.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/06-single-color.jpg"><img src="thumbs/06-single-color.jpg" width="100%" alt="06 單主色統一色調風"></a><br><sub>06 單主色統一色調風<br><a href="samples/06-single-color.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/04-dark-photo.jpg"><img src="thumbs/04-dark-photo.jpg" width="100%" alt="04 暗底照片風"></a><br><sub>04 暗底照片風</sub></td>
+<td align="center" width="33%"><a href="samples-html/05-big-title-serif.jpg"><img src="thumbs/05-big-title-serif.jpg" width="100%" alt="05 超大標題斜體襯線風"></a><br><sub>05 超大標題斜體襯線風</sub></td>
+<td align="center" width="33%"><a href="samples-html/06-single-color.jpg"><img src="thumbs/06-single-color.jpg" width="100%" alt="06 單主色統一色調風"></a><br><sub>06 單主色統一色調風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/07-japanese-picture-book.jpg"><img src="thumbs/07-japanese-picture-book.jpg" width="100%" alt="07 日系繪本風"></a><br><sub>07 日系繪本風<br><a href="samples/07-japanese-picture-book.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/08-minimal-white.jpg"><img src="thumbs/08-minimal-white.jpg" width="100%" alt="08 簡約白底風"></a><br><sub>08 簡約白底風<br><a href="samples/08-minimal-white.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/09-dark-tech.jpg"><img src="thumbs/09-dark-tech.jpg" width="100%" alt="09 深色科技感風"></a><br><sub>09 深色科技感風<br><a href="samples/09-dark-tech.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/07-japanese-picture-book.jpg"><img src="thumbs/07-japanese-picture-book.jpg" width="100%" alt="07 日系繪本風"></a><br><sub>07 日系繪本風</sub></td>
+<td align="center" width="33%"><a href="samples-html/08-minimal-white.jpg"><img src="thumbs/08-minimal-white.jpg" width="100%" alt="08 簡約白底風"></a><br><sub>08 簡約白底風</sub></td>
+<td align="center" width="33%"><a href="samples-html/09-dark-tech.jpg"><img src="thumbs/09-dark-tech.jpg" width="100%" alt="09 深色科技感風"></a><br><sub>09 深色科技感風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/10-handwritten-note.jpg"><img src="thumbs/10-handwritten-note.jpg" width="100%" alt="10 手寫筆記風"></a><br><sub>10 手寫筆記風<br><a href="samples/10-handwritten-note.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/11-nature-guide.jpg"><img src="thumbs/11-nature-guide.jpg" width="100%" alt="11 博物圖鑑教育資訊風"></a><br><sub>11 博物圖鑑教育資訊風<br><a href="samples/11-nature-guide.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/12-workflow-system-card.jpg"><img src="thumbs/12-workflow-system-card.jpg" width="100%" alt="12 高階工作流系統卡風"></a><br><sub>12 高階工作流系統卡風<br><a href="samples/12-workflow-system-card.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/10-handwritten-note.jpg"><img src="thumbs/10-handwritten-note.jpg" width="100%" alt="10 手寫筆記風"></a><br><sub>10 手寫筆記風</sub></td>
+<td align="center" width="33%"><a href="samples-html/11-nature-guide.jpg"><img src="thumbs/11-nature-guide.jpg" width="100%" alt="11 博物圖鑑教育資訊風"></a><br><sub>11 博物圖鑑教育資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/12-workflow-system-card.jpg"><img src="thumbs/12-workflow-system-card.jpg" width="100%" alt="12 高階工作流系統卡風"></a><br><sub>12 高階工作流系統卡風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/13-torn-paper-archive.jpg"><img src="thumbs/13-torn-paper-archive.jpg" width="100%" alt="13 撕紙立體檔案海報風"></a><br><sub>13 撕紙立體檔案海報風<br><a href="samples/13-torn-paper-archive.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/14-single-line-quote.jpg"><img src="thumbs/14-single-line-quote.jpg" width="100%" alt="14 單線哲思金句風"></a><br><sub>14 單線哲思金句風<br><a href="samples/14-single-line-quote.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/15-wide-quote-16x9.jpg"><img src="thumbs/15-wide-quote-16x9.jpg" width="100%" alt="15 寬幅引號金句風"></a><br><sub>15 寬幅引號金句風<br><a href="samples/15-wide-quote-16x9.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/13-torn-paper-archive.jpg"><img src="thumbs/13-torn-paper-archive.jpg" width="100%" alt="13 撕紙立體檔案海報風"></a><br><sub>13 撕紙立體檔案海報風</sub></td>
+<td align="center" width="33%"><a href="samples-html/14-single-line-quote.jpg"><img src="thumbs/14-single-line-quote.jpg" width="100%" alt="14 單線哲思金句風"></a><br><sub>14 單線哲思金句風</sub></td>
+<td align="center" width="33%"><a href="samples-html/15-wide-quote-16x9.jpg"><img src="thumbs/15-wide-quote-16x9.jpg" width="100%" alt="15 寬幅引號金句風"></a><br><sub>15 寬幅引號金句風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/16a-calligraphy-rice-paper.jpg"><img src="thumbs/16a-calligraphy-rice-paper.jpg" width="100%" alt="16a 書法金句風（宣紙朱印）"></a><br><sub>16a 書法金句風（宣紙朱印）<br><a href="samples/16a-calligraphy-rice-paper.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/16b-calligraphy-navy-gold.jpg"><img src="thumbs/16b-calligraphy-navy-gold.jpg" width="100%" alt="16b 書法金句風（深藍金箔）"></a><br><sub>16b 書法金句風（深藍金箔）<br><a href="samples/16b-calligraphy-navy-gold.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/17-dark-gold-line.jpg"><img src="thumbs/17-dark-gold-line.jpg" width="100%" alt="17 暗底金線短句風"></a><br><sub>17 暗底金線短句風<br><a href="samples/17-dark-gold-line.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/16a-calligraphy-rice-paper.jpg"><img src="thumbs/16a-calligraphy-rice-paper.jpg" width="100%" alt="16a 書法金句風（宣紙朱印）"></a><br><sub>16a 書法金句風（宣紙朱印）</sub></td>
+<td align="center" width="33%"><a href="samples-html/16b-calligraphy-navy-gold.jpg"><img src="thumbs/16b-calligraphy-navy-gold.jpg" width="100%" alt="16b 書法金句風（深藍金箔）"></a><br><sub>16b 書法金句風（深藍金箔）</sub></td>
+<td align="center" width="33%"><a href="samples-html/17-dark-gold-line.jpg"><img src="thumbs/17-dark-gold-line.jpg" width="100%" alt="17 暗底金線短句風"></a><br><sub>17 暗底金線短句風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/18-light-glass-info.jpg"><img src="thumbs/18-light-glass-info.jpg" width="100%" alt="18 淺底玻璃擬態資訊風"></a><br><sub>18 淺底玻璃擬態資訊風<br><a href="samples/18-light-glass-info.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/19-kraft-handdrawn-sections.jpg"><img src="thumbs/19-kraft-handdrawn-sections.jpg" width="100%" alt="19 米紙手繪分節資訊風"></a><br><sub>19 米紙手繪分節資訊風<br><a href="samples/19-kraft-handdrawn-sections.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/20-dark-gold-itinerary.jpg"><img src="thumbs/20-dark-gold-itinerary.jpg" width="100%" alt="20 暗金實景日程總覽風"></a><br><sub>20 暗金實景日程總覽風<br><a href="samples/20-dark-gold-itinerary.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/18-light-glass-info.jpg"><img src="thumbs/18-light-glass-info.jpg" width="100%" alt="18 淺底玻璃擬態資訊風"></a><br><sub>18 淺底玻璃擬態資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/19-kraft-handdrawn-sections.jpg"><img src="thumbs/19-kraft-handdrawn-sections.jpg" width="100%" alt="19 米紙手繪分節資訊風"></a><br><sub>19 米紙手繪分節資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/20-dark-gold-itinerary.jpg"><img src="thumbs/20-dark-gold-itinerary.jpg" width="100%" alt="20 暗金實景日程總覽風"></a><br><sub>20 暗金實景日程總覽風</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="samples-html/21a-illustrated-itinerary-path.jpg"><img src="thumbs/21a-illustrated-itinerary-path.jpg" width="100%" alt="21a 插畫行程總覽風（路徑）"></a><br><sub>21a 插畫行程總覽風（路徑）<br><a href="samples/21a-illustrated-itinerary-path.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/21b-illustrated-itinerary-ring.jpg"><img src="thumbs/21b-illustrated-itinerary-ring.jpg" width="100%" alt="21b 插畫行程總覽風（環形）"></a><br><sub>21b 插畫行程總覽風（環形）<br><a href="samples/21b-illustrated-itinerary-ring.jpg">AI 版</a></sub></td>
-<td align="center" width="33%"><a href="samples-html/22-four-panel-dialogue.jpg"><img src="thumbs/22-four-panel-dialogue.jpg" width="100%" alt="22 四格對話漫畫卡風"></a><br><sub>22 四格對話漫畫卡風<br><a href="samples/22-four-panel-dialogue.jpg">AI 版</a></sub></td>
+<td align="center" width="33%"><a href="samples-html/21a-illustrated-itinerary-path.jpg"><img src="thumbs/21a-illustrated-itinerary-path.jpg" width="100%" alt="21a 插畫行程總覽風（路徑）"></a><br><sub>21a 插畫行程總覽風（路徑）</sub></td>
+<td align="center" width="33%"><a href="samples-html/21b-illustrated-itinerary-ring.jpg"><img src="thumbs/21b-illustrated-itinerary-ring.jpg" width="100%" alt="21b 插畫行程總覽風（環形）"></a><br><sub>21b 插畫行程總覽風（環形）</sub></td>
+<td align="center" width="33%"><a href="samples-html/22-four-panel-dialogue.jpg"><img src="thumbs/22-four-panel-dialogue.jpg" width="100%" alt="22 四格對話漫畫卡風"></a><br><sub>22 四格對話漫畫卡風</sub></td>
 </tr>
 </table>
 
