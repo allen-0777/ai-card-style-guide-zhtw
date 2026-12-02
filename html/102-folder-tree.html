@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>102 資料夾樹狀目錄風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F2F4F8}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:12px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:18px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:30px;height:30px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F2F4F8;color:#1F2933}
+.tg{position:absolute;left:70px;top:50px;font-size:24px;font-weight:700;letter-spacing:5px;color:#1F2933}
+h1{position:absolute;left:66px;top:92px;font-size:84px;font-weight:900;color:#1F2933;white-space:nowrap}
+.sb{position:absolute;left:70px;top:204px;font-size:28px;font-weight:600;color:#1F2933}
+
+.pnl{position:absolute;left:70px;top:280px;width:940px;height:780px;background:#FFFFFF;border:3px solid #CBD3DD;border-radius:22px;box-sizing:border-box}
+.rw{position:absolute;font-size:34px;font-weight:800;color:#1F2933;white-space:nowrap;line-height:44px}
+.pl{position:absolute;right:100px;height:40px;line-height:40px;padding:0 20px;border-radius:20px;background:#DCEBFF;color:#1F4E8C;font-size:26px;font-weight:800}
+.fd{position:absolute;width:40px;height:30px;background:#F2B84B;border-radius:5px}
+.fd:before{content:"";position:absolute;left:0;top:-8px;width:18px;height:10px;background:#F2B84B;border-radius:5px 5px 0 0}
+.fi{position:absolute;width:30px;height:38px;background:#FFFFFF;border:3px solid #9AA5B1;border-radius:4px;box-sizing:border-box}
+.nt{position:absolute;left:70px;top:1088px;font-size:26px;font-weight:700;color:#1F2933}
+.lg{position:absolute;left:70px;top:1160px;flex-wrap:wrap;width:940px;row-gap:12px}
+.ft{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#1F2933}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F2F4F8|6|6-->
+<!--probe|背景色 右上|#F2F4F8|1073|6-->
+<!--probe|背景色 右下|#F2F4F8|1073|1343-->
+<!--probe|背景色 左下|#F2F4F8|6|1343-->
+<div class="tg">資料夾樹狀目錄風</div><h1 data-v="#1F2933" data-k="標題字">整理好的檔案夾</h1><div class="sb">縮排表示層級 連接線表示從屬</div><div class="pnl" data-v="#CBD3DD" data-k="面板邊框" data-m="has"></div><svg style="position:absolute;left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="M130 362 L130 410 L158 410" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round" data-v="#9AA5B1" data-k="連接線" data-m="has"/><path d="M186 428 L186 476 L214 476" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M186 428 L186 542 L214 542" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M242 560 L242 608 L270 608" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M186 428 L186 674 L214 674" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M130 362 L130 740 L158 740" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M186 758 L186 806 L214 806" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M242 824 L242 872 L270 872" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M186 758 L186 938 L214 938" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/><path d="M130 362 L130 1004 L158 1004" fill="none" stroke="#9AA5B1" stroke-width="4" stroke-linejoin="round"/></svg><div class="fd" style="left:110px;top:329px" data-v="#F2B84B" data-k="資料夾圖示" data-m="has"></div><div class="rw" style="left:166px;top:322px">我的筆記</div><div class="fd" style="left:166px;top:395px"></div><div class="rw" style="left:222px;top:388px">工作</div><div class="fi" style="left:227px;top:457px"></div><div class="rw" style="left:278px;top:454px">週報.txt</div><div class="pl" style="top:456px" data-v="#DCEBFF" data-k="標籤底" data-m="has">每週五更新</div><div class="fd" style="left:222px;top:527px"></div><div class="rw" style="left:278px;top:520px">專案</div><div class="fi" style="left:283px;top:589px"></div><div class="rw" style="left:334px;top:586px">計畫.md</div><div class="fi" style="left:227px;top:655px"></div><div class="rw" style="left:278px;top:652px">預算.csv</div><div class="pl" style="top:654px">先填這個</div><div class="fd" style="left:166px;top:725px"></div><div class="rw" style="left:222px;top:718px">學習</div><div class="fd" style="left:222px;top:791px"></div><div class="rw" style="left:278px;top:784px">英文</div><div class="fi" style="left:283px;top:853px"></div><div class="rw" style="left:334px;top:850px">單字表.md</div><div class="fi" style="left:227px;top:919px"></div><div class="rw" style="left:278px;top:916px">讀書心得.md</div><div class="fd" style="left:166px;top:989px"></div><div class="rw" style="left:222px;top:982px">備份</div><div class="pl" style="top:984px">每月一次</div><div class="nt">名稱與層級皆為虛構示範</div><div class="lg "><div class="lgi"><i class="sw" data-k="色票 底" data-v="#F2F4F8" data-m="mode" style="background:#F2F4F8;border:2px solid #1F2933;"></i><span>底<br><b>#F2F4F8</b></span></div><div class="lgi"><i class="sw" data-k="色票 面板" data-v="#FFFFFF" data-m="mode" style="background:#FFFFFF;border:2px solid #1F2933;"></i><span>面板<br><b>#FFFFFF</b></span></div><div class="lgi"><i class="sw" data-k="色票 面板線" data-v="#CBD3DD" data-m="mode" style="background:#CBD3DD;border:2px solid #1F2933;"></i><span>面板線<br><b>#CBD3DD</b></span></div><div class="lgi"><i class="sw" data-k="色票 連接線" data-v="#9AA5B1" data-m="mode" style="background:#9AA5B1;border:2px solid #1F2933;"></i><span>連接線<br><b>#9AA5B1</b></span></div><div class="lgi"><i class="sw" data-k="色票 資料夾" data-v="#F2B84B" data-m="mode" style="background:#F2B84B;border:2px solid #1F2933;"></i><span>資料夾<br><b>#F2B84B</b></span></div><div class="lgi"><i class="sw" data-k="色票 標籤底" data-v="#DCEBFF" data-m="mode" style="background:#DCEBFF;border:2px solid #1F2933;"></i><span>標籤底<br><b>#DCEBFF</b></span></div><div class="lgi"><i class="sw" data-k="色票 標籤字" data-v="#1F4E8C" data-m="mode" style="background:#1F4E8C;border:2px solid #1F2933;"></i><span>標籤字<br><b>#1F4E8C</b></span></div></div><div class="ft"><span>資料夾樹狀目錄風</span><span>102／102</span></div>
+</div>
+</body>
+</html>

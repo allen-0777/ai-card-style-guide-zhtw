@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 89 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 102 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,12 +8,12 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 89，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 102，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
 
-縮圖為 HTML/CSS 版，點圖看原尺寸。樣張編號與風格文件的條目編號不完全相同，請以風格名稱對照。
+縮圖為 HTML/CSS 版，點圖看原尺寸。樣張編號與風格文件的條目編號不完全相同，請以風格名稱對照。風格文件把早期三種封面測試合併成第 7 條，所以條目標題比樣張編號少兩條。
 
 <table>
 <tr>
@@ -178,7 +178,27 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="samples-html/89-paper-craft-topdown.jpg"><img src="thumbs/89-paper-craft-topdown.jpg" width="100%" alt="89 桌面紙藝俯拍風"></a><br><sub>89 桌面紙藝俯拍風</sub></td>
-<td width="33%"></td>
+<td align="center" width="33%"><a href="samples-html/90-bingo-card.jpg"><img src="thumbs/90-bingo-card.jpg" width="100%" alt="90 賓果卡風"></a><br><sub>90 賓果卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/91-punch-card.jpg"><img src="thumbs/91-punch-card.jpg" width="100%" alt="91 打孔卡風"></a><br><sub>91 打孔卡風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/92-library-card.jpg"><img src="thumbs/92-library-card.jpg" width="100%" alt="92 借書卡風"></a><br><sub>92 借書卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/93-small-multiples.jpg"><img src="thumbs/93-small-multiples.jpg" width="100%" alt="93 小多圖並排風"></a><br><sub>93 小多圖並排風</sub></td>
+<td align="center" width="33%"><a href="samples-html/94-slope-chart.jpg"><img src="thumbs/94-slope-chart.jpg" width="100%" alt="94 斜率圖風"></a><br><sub>94 斜率圖風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/95-radar-card.jpg"><img src="thumbs/95-radar-card.jpg" width="100%" alt="95 雷達圖能力卡風"></a><br><sub>95 雷達圖能力卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/96-funnel.jpg"><img src="thumbs/96-funnel.jpg" width="100%" alt="96 漏斗收斂風"></a><br><sub>96 漏斗收斂風</sub></td>
+<td align="center" width="33%"><a href="samples-html/97-concentric-rings.jpg"><img src="thumbs/97-concentric-rings.jpg" width="100%" alt="97 同心圓環擴張風"></a><br><sub>97 同心圓環擴張風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/98-giant-number.jpg"><img src="thumbs/98-giant-number.jpg" width="100%" alt="98 一個大數字英雄風"></a><br><sub>98 一個大數字英雄風</sub></td>
+<td align="center" width="33%"><a href="samples-html/99-equation.jpg"><img src="thumbs/99-equation.jpg" width="100%" alt="99 等式拼合風"></a><br><sub>99 等式拼合風</sub></td>
+<td align="center" width="33%"><a href="samples-html/100-donut-chart.jpg"><img src="thumbs/100-donut-chart.jpg" width="100%" alt="100 圓環佔比圖風"></a><br><sub>100 圓環佔比圖風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/101-sewing-pattern.jpg"><img src="thumbs/101-sewing-pattern.jpg" width="100%" alt="101 裁縫紙樣風"></a><br><sub>101 裁縫紙樣風</sub></td>
+<td align="center" width="33%"><a href="samples-html/102-folder-tree.jpg"><img src="thumbs/102-folder-tree.jpg" width="100%" alt="102 資料夾樹狀目錄風"></a><br><sub>102 資料夾樹狀目錄風</sub></td>
 <td width="33%"></td>
 </tr>
 </table>
