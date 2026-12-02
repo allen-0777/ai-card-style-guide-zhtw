@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>75 測驗選擇題卡風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F3EEFF}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:14px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:19px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:32px;height:32px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F3EEFF;color:#3D2C8D}
+.tg{position:absolute;left:70px;top:50px;font-size:24px;font-weight:700;letter-spacing:5px;color:#3D2C8D}
+h1{position:absolute;left:66px;top:92px;font-size:84px;font-weight:900;color:#3D2C8D;white-space:nowrap}
+.sb{position:absolute;left:70px;top:204px;font-size:28px;font-weight:600;color:#3D2C8D}
+
+.cd{position:absolute;left:70px;top:290px;width:940px;height:830px;background:#FFFFFF;border:6px solid #3D2C8D;border-radius:28px;box-shadow:12px 12px 0 #3D2C8D}
+.pg{position:absolute;left:110px;top:322px;font-size:26px;font-weight:800;color:#3D2C8D}
+.pb{position:absolute;left:380px;top:332px;width:540px;height:16px;background:#C9BFF5;border-radius:8px}
+.pb i{display:block;width:324px;height:16px;background:#3D2C8D;border-radius:8px}
+.q{position:absolute;left:110px;top:390px;width:860px;font-size:44px;font-weight:900;line-height:1.35;color:#3D2C8D}
+.op{position:absolute;left:110px;width:860px;height:100px;border:5px solid #3D2C8D;border-radius:18px;background:#FFFFFF;display:flex;align-items:center;padding:0 22px;box-sizing:border-box;gap:22px;font-size:34px;font-weight:700;color:#3D2C8D}
+.op .l{width:56px;height:56px;border-radius:50%;border:5px solid #3D2C8D;text-align:center;line-height:46px;font-size:30px;font-weight:900;flex:none;box-sizing:border-box}
+.op.ok{background:#BFEBC8;border-color:#1F9D55}
+.op.ng{background:#FFD6D6;border-color:#D64545}
+.op.ok .l{background:#1F9D55;border-color:#1F9D55;color:#FFFFFF}
+.op.ng .l{background:#D64545;border-color:#D64545;color:#FFFFFF}
+.op .t{flex:1}
+.ex{position:absolute;left:110px;top:965px;width:860px;height:120px;background:#C9BFF5;border-radius:16px;padding:16px 24px;box-sizing:border-box;font-size:30px;font-weight:700;line-height:1.45;color:#3D2C8D}
+.lg{position:absolute;left:70px;top:1170px;flex-wrap:wrap;width:940px;row-gap:12px}
+.ft{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#3D2C8D}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F3EEFF|6|6-->
+<!--probe|背景色 右上|#F3EEFF|1073|6-->
+<!--probe|背景色 右下|#F3EEFF|1073|1343-->
+<!--probe|背景色 左下|#F3EEFF|6|1343-->
+<div class="tg">測驗選擇題卡風</div><h1 data-v="#3D2C8D" data-k="標題字">小測驗時間</h1><div class="sb">選一個答案 看看對不對</div><div class="cd" data-v="#FFFFFF" data-k="卡面白" data-m="has"></div><div class="pg">第 3 題 ／ 共 5 題</div><div class="pb"><i data-v="#3D2C8D" data-k="進度條" data-m="has"></i></div><div class="q">哪一種做法，最能讓小目標持續下去？</div><div class="op " style="top:520px"><span class="l">A</span><span class="t">一次把整週排滿</span></div><div class="op ok" style="top:632px" data-v="#BFEBC8" data-k="正確列" data-m="has"><span class="l">B</span><span class="t">每天固定五分鐘</span><svg width="44" height="44" viewBox="0 0 44 44"><path d="M8 23 L18 33 L37 11" fill="none" stroke="#1F9D55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="op ng" style="top:744px" data-v="#FFD6D6" data-k="錯誤列" data-m="has"><span class="l">C</span><span class="t">想到才做</span><svg width="40" height="40" viewBox="0 0 40 40"><path d="M7 7 L33 33 M33 7 L7 33" fill="none" stroke="#D64545" stroke-width="7" stroke-linecap="round"/></svg></div><div class="op " style="top:856px"><span class="l">D</span><span class="t">等心情好再開始</span></div><div class="ex">解析：又短又固定的時間最容易重複，所以選 B。C 是被想起才做，這題標成錯誤示範。</div><div class="lg "><div class="lgi"><i class="sw" data-k="色票 底" data-v="#F3EEFF" data-m="mode" style="background:#F3EEFF;border:2px solid #3D2C8D;"></i><span>底<br><b>#F3EEFF</b></span></div><div class="lgi"><i class="sw" data-k="色票 卡面" data-v="#FFFFFF" data-m="mode" style="background:#FFFFFF;border:2px solid #3D2C8D;"></i><span>卡面<br><b>#FFFFFF</b></span></div><div class="lgi"><i class="sw" data-k="色票 深紫" data-v="#3D2C8D" data-m="mode" style="background:#3D2C8D;border:2px solid #3D2C8D;"></i><span>深紫<br><b>#3D2C8D</b></span></div><div class="lgi"><i class="sw" data-k="色票 正確底" data-v="#BFEBC8" data-m="mode" style="background:#BFEBC8;border:2px solid #3D2C8D;"></i><span>正確底<br><b>#BFEBC8</b></span></div><div class="lgi"><i class="sw" data-k="色票 正確框" data-v="#1F9D55" data-m="mode" style="background:#1F9D55;border:2px solid #3D2C8D;"></i><span>正確框<br><b>#1F9D55</b></span></div><div class="lgi"><i class="sw" data-k="色票 錯誤底" data-v="#FFD6D6" data-m="mode" style="background:#FFD6D6;border:2px solid #3D2C8D;"></i><span>錯誤底<br><b>#FFD6D6</b></span></div><div class="lgi"><i class="sw" data-k="色票 錯誤框" data-v="#D64545" data-m="mode" style="background:#D64545;border:2px solid #3D2C8D;"></i><span>錯誤框<br><b>#D64545</b></span></div><div class="lgi"><i class="sw" data-k="色票 解析底" data-v="#C9BFF5" data-m="mode" style="background:#C9BFF5;border:2px solid #3D2C8D;"></i><span>解析底<br><b>#C9BFF5</b></span></div></div><div class="ft"><span>測驗選擇題卡風</span><span>75／77</span></div>
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 65 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 77 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,7 +8,7 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 65，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 77，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
@@ -138,6 +138,26 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="samples-html/65-carousel-contrast.jpg"><img src="thumbs/65-carousel-contrast.jpg" width="100%" alt="65 雙色極簡輪播資訊風 4／4"></a><br><sub>65 雙色極簡輪播資訊風 4／4</sub></td>
+<td align="center" width="33%"><a href="samples-html/66-metro-route-map.jpg"><img src="thumbs/66-metro-route-map.jpg" width="100%" alt="66 地鐵路線圖風"></a><br><sub>66 地鐵路線圖風</sub></td>
+<td align="center" width="33%"><a href="samples-html/67-memphis-pattern.jpg"><img src="thumbs/67-memphis-pattern.jpg" width="100%" alt="67 孟菲斯幾何圖案風"></a><br><sub>67 孟菲斯幾何圖案風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/68-instant-frames.jpg"><img src="thumbs/68-instant-frames.jpg" width="100%" alt="68 即拍即得相框風"></a><br><sub>68 即拍即得相框風</sub></td>
+<td align="center" width="33%"><a href="samples-html/69-cycle-flywheel.jpg"><img src="thumbs/69-cycle-flywheel.jpg" width="100%" alt="69 循環飛輪風"></a><br><sub>69 循環飛輪風</sub></td>
+<td align="center" width="33%"><a href="samples-html/70-bracket-tree.jpg"><img src="thumbs/70-bracket-tree.jpg" width="100%" alt="70 晉級賽程樹風"></a><br><sub>70 晉級賽程樹風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/71-nutrition-facts.jpg"><img src="thumbs/71-nutrition-facts.jpg" width="100%" alt="71 營養標示風"></a><br><sub>71 營養標示風</sub></td>
+<td align="center" width="33%"><a href="samples-html/72-wayfinding-signs.jpg"><img src="thumbs/72-wayfinding-signs.jpg" width="100%" alt="72 機場導引標示風"></a><br><sub>72 機場導引標示風</sub></td>
+<td align="center" width="33%"><a href="samples-html/73-dictionary-entry.jpg"><img src="thumbs/73-dictionary-entry.jpg" width="100%" alt="73 詞典條目風"></a><br><sub>73 詞典條目風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/74-weekly-gantt.jpg"><img src="thumbs/74-weekly-gantt.jpg" width="100%" alt="74 週班表甘特風"></a><br><sub>74 週班表甘特風</sub></td>
+<td align="center" width="33%"><a href="samples-html/75-quiz-card.jpg"><img src="thumbs/75-quiz-card.jpg" width="100%" alt="75 測驗選擇題卡風"></a><br><sub>75 測驗選擇題卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/76-sticker-sheet.jpg"><img src="thumbs/76-sticker-sheet.jpg" width="100%" alt="76 貼紙包圖鑑風"></a><br><sub>76 貼紙包圖鑑風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/77-bookshelf-spines.jpg"><img src="thumbs/77-bookshelf-spines.jpg" width="100%" alt="77 書架書脊風"></a><br><sub>77 書架書脊風</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
