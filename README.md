@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 64 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 65 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,7 +8,7 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 64，其中 16、21、45 各有兩張，56 是一組三張連圖）與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 65，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
@@ -130,6 +130,16 @@
 <td align="center" width="33%"><a href="samples-html/62-spectrum-scale.jpg"><img src="thumbs/62-spectrum-scale.jpg" width="100%" alt="62 光譜刻度風"></a><br><sub>62 光譜刻度風</sub></td>
 <td align="center" width="33%"><a href="samples-html/63-serpentine-timeline.jpg"><img src="thumbs/63-serpentine-timeline.jpg" width="100%" alt="63 蛇行年表風"></a><br><sub>63 蛇行年表風</sub></td>
 <td align="center" width="33%"><a href="samples-html/64-rarity-display.jpg"><img src="thumbs/64-rarity-display.jpg" width="100%" alt="64 收藏品稀有度陳列風"></a><br><sub>64 收藏品稀有度陳列風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/65-carousel-list.jpg"><img src="thumbs/65-carousel-list.jpg" width="100%" alt="65 雙色極簡輪播資訊風 1／4"></a><br><sub>65 雙色極簡輪播資訊風 1／4</sub></td>
+<td align="center" width="33%"><a href="samples-html/65-carousel-inset.jpg"><img src="thumbs/65-carousel-inset.jpg" width="100%" alt="65 雙色極簡輪播資訊風 2／4"></a><br><sub>65 雙色極簡輪播資訊風 2／4</sub></td>
+<td align="center" width="33%"><a href="samples-html/65-carousel-points.jpg"><img src="thumbs/65-carousel-points.jpg" width="100%" alt="65 雙色極簡輪播資訊風 3／4"></a><br><sub>65 雙色極簡輪播資訊風 3／4</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/65-carousel-contrast.jpg"><img src="thumbs/65-carousel-contrast.jpg" width="100%" alt="65 雙色極簡輪播資訊風 4／4"></a><br><sub>65 雙色極簡輪播資訊風 4／4</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
