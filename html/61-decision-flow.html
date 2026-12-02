@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>61 決策診斷流程圖風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F7F5EF}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:18px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:20px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:36px;height:36px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F7F5EF;color:#14213D}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#D8D4C8 0,#D8D4C8 2px,transparent 2.6px);background-size:30px 30px}
+.tg{position:absolute;left:70px;top:50px;font-size:24px;font-weight:700;letter-spacing:5px;color:#14213D}
+h1{position:absolute;left:66px;top:92px;font-size:76px;font-weight:900;color:#14213D;white-space:nowrap}
+.st{position:absolute;left:430px;top:238px;width:220px;height:52px;border-radius:26px;background:#14213D;color:#FFFFFF;font-size:26px;font-weight:800;text-align:center;line-height:52px;letter-spacing:2px}
+.hx{position:absolute;color:#FFFFFF;font-size:36px;font-weight:800;text-align:center;display:flex;align-items:center;justify-content:center}
+.pl{position:absolute;width:96px;height:44px;border-radius:22px;color:#FFFFFF;font-size:26px;font-weight:900;text-align:center;line-height:44px;letter-spacing:2px}
+.rc{position:absolute;height:140px;background:#FFF3C4;border:5px solid #14213D;box-shadow:8px 8px 0 #14213D;padding:18px 22px;color:#14213D}
+.rc b{display:block;font-size:40px;font-weight:900}
+.rc span{display:block;font-size:26px;font-weight:600;margin-top:6px}
+.lg{position:absolute;left:70px;top:1158px;flex-wrap:wrap;width:940px;row-gap:12px}
+.ft{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#14213D}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F7F5EF|3|3-->
+<div class="dots" data-v="#D8D4C8" data-k="點格紙點" data-m="has"></div><div class="tg">決策診斷流程圖風</div><h1 data-v="#14213D" data-k="標題字">要不要整理桌面</h1><div class="st">從這裡開始</div><svg style="position:absolute;left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="M540 290 V350 M540 530 V585 M300 585 H825 M300 585 V690 M825 585 V690 M300 860 V925 M245 925 H695 M245 925 V985 M695 925 V985" stroke="#14213D" stroke-width="5" fill="none" stroke-linejoin="round" data-v="#14213D" data-k="連線"/><polygon points="300,440 363,350 717,350 780,440 717,530 363,530" fill="#1E2A44" stroke="#14213D" stroke-width="5" data-v="#1E2A44" data-k="問題節點"/><polygon points="80,775 139,690 460,690 520,775 460,860 139,860" fill="#1E2A44" stroke="#14213D" stroke-width="5"/></svg><div class="hx" style="left:300px;top:350px;width:480px;height:180px">桌面看起來亂嗎？</div><div class="hx" style="left:80px;top:690px;width:440px;height:170px">待會有人要來嗎？</div><div class="pl" style="left:252px;top:603px;background:#2E8B57" data-v="#2E8B57" data-k="YES 膠囊" data-m="mode">YES</div><div class="pl" style="left:777px;top:603px;background:#D9534F" data-v="#D9534F" data-k="NO 膠囊" data-m="mode">NO</div><div class="pl" style="left:197px;top:933px;background:#2E8B57" data-v="#2E8B57" data-k="YES 膠囊" data-m="mode">YES</div><div class="pl" style="left:647px;top:933px;background:#D9534F" data-v="#D9534F" data-k="NO 膠囊" data-m="mode">NO</div><div class="rc" style="left:70px;top:985px;width:350px" data-v="#FFF3C4" data-k="結果卡" data-m="has"><b>現在整理</b><span>十分鐘就好</span></div><div class="rc" style="left:520px;top:985px;width:350px"><b>只收一區</b><span>最亂的那一處</span></div><div class="rc" style="left:650px;top:690px;width:360px"><b>先不用整理</b><span>維持現在就好</span></div><div class="lg "><div class="lgi"><i class="sw" data-k="色票 點格紙" data-v="#F7F5EF" data-m="mode" style="background:#F7F5EF;border:2px solid #14213D;"></i><span>點格紙<br><b>#F7F5EF</b></span></div><div class="lgi"><i class="sw" data-k="色票 點" data-v="#D8D4C8" data-m="mode" style="background:#D8D4C8;border:2px solid #14213D;"></i><span>點<br><b>#D8D4C8</b></span></div><div class="lgi"><i class="sw" data-k="色票 節點" data-v="#1E2A44" data-m="mode" style="background:#1E2A44;border:2px solid #14213D;"></i><span>節點<br><b>#1E2A44</b></span></div><div class="lgi"><i class="sw" data-k="色票 YES" data-v="#2E8B57" data-m="mode" style="background:#2E8B57;border:2px solid #14213D;"></i><span>YES<br><b>#2E8B57</b></span></div><div class="lgi"><i class="sw" data-k="色票 NO" data-v="#D9534F" data-m="mode" style="background:#D9534F;border:2px solid #14213D;"></i><span>NO<br><b>#D9534F</b></span></div><div class="lgi"><i class="sw" data-k="色票 結果卡" data-v="#FFF3C4" data-m="mode" style="background:#FFF3C4;border:2px solid #14213D;"></i><span>結果卡<br><b>#FFF3C4</b></span></div><div class="lgi"><i class="sw" data-k="色票 墨" data-v="#14213D" data-m="mode" style="background:#14213D;border:2px solid #14213D;"></i><span>墨<br><b>#14213D</b></span></div></div><div class="ft"><span>決策診斷流程圖風</span><span>61／64</span></div>
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 52 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 64 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,7 +8,7 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 52，其中 16、21、45 各有兩張）與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 64，其中 16、21、45 各有兩張，56 是一組三張連圖）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
@@ -108,8 +108,28 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="samples-html/52-trifold-zine.jpg"><img src="thumbs/52-trifold-zine.jpg" width="100%" alt="52 三摺小誌展開風"></a><br><sub>52 三摺小誌展開風</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td align="center" width="33%"><a href="samples-html/53-depth-strata.jpg"><img src="thumbs/53-depth-strata.jpg" width="100%" alt="53 深度剖面分層風"></a><br><sub>53 深度剖面分層風</sub></td>
+<td align="center" width="33%"><a href="samples-html/54-scale-zoom.jpg"><img src="thumbs/54-scale-zoom.jpg" width="100%" alt="54 尺度縮放比較風"></a><br><sub>54 尺度縮放比較風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/55-patent-sheet.jpg"><img src="thumbs/55-patent-sheet.jpg" width="100%" alt="55 專利圖說風"></a><br><sub>55 專利圖說風</sub></td>
+<td align="center" width="33%"><a href="samples-html/56-panorama-1.jpg"><img src="thumbs/56-panorama-1.jpg" width="100%" alt="56 跨頁連續全景輪播風 1／3"></a><br><sub>56 跨頁連續全景輪播風 1／3</sub></td>
+<td align="center" width="33%"><a href="samples-html/56-panorama-2.jpg"><img src="thumbs/56-panorama-2.jpg" width="100%" alt="56 跨頁連續全景輪播風 2／3"></a><br><sub>56 跨頁連續全景輪播風 2／3</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/56-panorama-3.jpg"><img src="thumbs/56-panorama-3.jpg" width="100%" alt="56 跨頁連續全景輪播風 3／3"></a><br><sub>56 跨頁連續全景輪播風 3／3</sub></td>
+<td align="center" width="33%"><a href="samples-html/57-sankey-flow.jpg"><img src="thumbs/57-sankey-flow.jpg" width="100%" alt="57 桑基流向圖風"></a><br><sub>57 桑基流向圖風</sub></td>
+<td align="center" width="33%"><a href="samples-html/58-treemap.jpg"><img src="thumbs/58-treemap.jpg" width="100%" alt="58 面積樹狀圖風"></a><br><sub>58 面積樹狀圖風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/59-compare-matrix.jpg"><img src="thumbs/59-compare-matrix.jpg" width="100%" alt="59 比較矩陣表風"></a><br><sub>59 比較矩陣表風</sub></td>
+<td align="center" width="33%"><a href="samples-html/60-swatch-file.jpg"><img src="thumbs/60-swatch-file.jpg" width="100%" alt="60 色票配色檔案風"></a><br><sub>60 色票配色檔案風</sub></td>
+<td align="center" width="33%"><a href="samples-html/61-decision-flow.jpg"><img src="thumbs/61-decision-flow.jpg" width="100%" alt="61 決策診斷流程圖風"></a><br><sub>61 決策診斷流程圖風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/62-spectrum-scale.jpg"><img src="thumbs/62-spectrum-scale.jpg" width="100%" alt="62 光譜刻度風"></a><br><sub>62 光譜刻度風</sub></td>
+<td align="center" width="33%"><a href="samples-html/63-serpentine-timeline.jpg"><img src="thumbs/63-serpentine-timeline.jpg" width="100%" alt="63 蛇行年表風"></a><br><sub>63 蛇行年表風</sub></td>
+<td align="center" width="33%"><a href="samples-html/64-rarity-display.jpg"><img src="thumbs/64-rarity-display.jpg" width="100%" alt="64 收藏品稀有度陳列風"></a><br><sub>64 收藏品稀有度陳列風</sub></td>
 </tr>
 </table>
 
