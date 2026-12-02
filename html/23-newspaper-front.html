@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>23 報紙頭版編輯風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F5F2EB}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:30px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:44px;height:44px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F5F2EB;color:#1A1A1A;font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC","PMingLiU",serif}
+.meta{position:absolute;left:70px;right:70px;top:52px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;letter-spacing:3px;color:#1A1A1A}
+.r1{position:absolute;left:70px;right:70px;height:5px;background:#1A1A1A}
+.r2{position:absolute;left:70px;right:70px;height:2px;background:#1A1A1A}
+.mast{position:absolute;left:0;right:0;top:100px;text-align:center;font-size:132px;font-weight:700;letter-spacing:26px;padding-left:26px;color:#1A1A1A;line-height:1.1}
+.tagr{position:absolute;left:70px;top:322px;background:#D63B30;color:#F5F2EB;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:26px;font-weight:700;letter-spacing:6px;padding:8px 20px}
+h1{position:absolute;left:66px;top:376px;font-size:104px;line-height:1.14;font-weight:700;color:#1A1A1A;letter-spacing:2px}
+h1 em{font-style:normal;color:#D63B30}
+.col{position:absolute;top:660px;height:400px}
+.col.l{left:70px;width:560px;font-size:30px;line-height:1.7;font-weight:500;color:#1A1A1A}
+.col.l .dc{float:left;font-size:104px;line-height:.92;font-weight:700;margin:6px 14px 0 0;color:#D63B30}
+.vd{position:absolute;left:668px;top:660px;width:2px;height:400px;background:#C9C4B8}
+.col.r{left:708px;width:302px;text-align:center}
+.col.r .n{font-size:250px;line-height:1;font-weight:700;color:#1A1A1A}
+.col.r .n2{font-size:44px;font-weight:700;color:#1A1A1A;margin-top:-6px}
+.col.r .n3{font-size:24px;font-weight:500;margin-top:10px;line-height:1.5;color:#1A1A1A}
+.hl{position:absolute;left:70px;right:70px;top:1088px;height:2px;background:#C9C4B8}
+.lg{position:absolute;left:70px;top:1124px;gap:30px;color:#1A1A1A;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.ft{position:absolute;left:70px;right:70px;bottom:36px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#1A1A1A}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F5F2EB|6|6-->
+<!--probe|背景色 右上|#F5F2EB|1073|6-->
+<!--probe|背景色 右下|#F5F2EB|1073|1343-->
+<div class="meta"><span>第 12 期</span><span>2026 年 12 月</span><span>虛構刊物</span></div>
+<div class="r1" style="top:96px"></div><div class="r2" style="top:106px"></div>
+<div class="mast" data-v="#1A1A1A" data-k="墨色刊名">週記報</div>
+<div class="r2" style="top:262px"></div><div class="r1" style="top:270px"></div>
+<div class="tagr" data-v="#D63B30" data-k="紅色標籤" data-m="mode">本期頭條　報紙頭版編輯風</div>
+<h1 data-v="#1A1A1A" data-k="墨色標題">先寫<em data-v="#D63B30" data-k="紅色強調字">重點</em><br>再補充細節</h1>
+<div class="col l"><span class="dc" data-v="#D63B30" data-k="紅色首字" >先</span>把最重要的一句話放在最上面，讀者三秒內就知道這一版在講什麼。接著才補充背景，再往下是細節與出處。版面像一份小報，標題大、欄位窄、線條細，資訊一欄一欄往下讀。</div>
+<div class="vd" data-v="#C9C4B8" data-k="欄線"></div>
+<div class="col r"><div class="n">3</div><div class="n2">三件就夠</div><div class="n3">一則標題<br>一段導言<br>一個出處</div></div>
+<div class="hl" data-v="#C9C4B8" data-k="細線"></div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 紙底" data-v="#F5F2EB" data-m="mode" style="background:#F5F2EB;border:2px solid #1A1A1A;"></i><span>紙底<br><b>#F5F2EB</b></span></div><div class="lgi"><i class="sw" data-k="色票 墨字" data-v="#1A1A1A" data-m="mode" style="background:#1A1A1A;border:2px solid #1A1A1A;"></i><span>墨字<br><b>#1A1A1A</b></span></div><div class="lgi"><i class="sw" data-k="色票 細線" data-v="#C9C4B8" data-m="mode" style="background:#C9C4B8;border:2px solid #1A1A1A;"></i><span>細線<br><b>#C9C4B8</b></span></div><div class="lgi"><i class="sw" data-k="色票 強調紅" data-v="#D63B30" data-m="mode" style="background:#D63B30;border:2px solid #1A1A1A;"></i><span>強調紅<br><b>#D63B30</b></span></div></div>
+<div class="ft"><span>報紙頭版編輯風</span><span>23／32</span></div>
+
+</div>
+</body>
+</html>

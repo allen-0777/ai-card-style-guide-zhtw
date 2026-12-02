@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 22 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 32 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -9,7 +9,7 @@
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
 | [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張與原始檔，色碼與文件一致 |
-| [samples/](samples/) | AI 生成版樣張，色彩與文件色碼會有些微落差 |
+| [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
 
@@ -55,6 +55,26 @@
 <td align="center" width="33%"><a href="samples-html/21a-illustrated-itinerary-path.jpg"><img src="thumbs/21a-illustrated-itinerary-path.jpg" width="100%" alt="21a 插畫行程總覽風（路徑）"></a><br><sub>21a 插畫行程總覽風（路徑）</sub></td>
 <td align="center" width="33%"><a href="samples-html/21b-illustrated-itinerary-ring.jpg"><img src="thumbs/21b-illustrated-itinerary-ring.jpg" width="100%" alt="21b 插畫行程總覽風（環形）"></a><br><sub>21b 插畫行程總覽風（環形）</sub></td>
 <td align="center" width="33%"><a href="samples-html/22-four-panel-dialogue.jpg"><img src="thumbs/22-four-panel-dialogue.jpg" width="100%" alt="22 四格對話漫畫卡風"></a><br><sub>22 四格對話漫畫卡風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/23-newspaper-front.jpg"><img src="thumbs/23-newspaper-front.jpg" width="100%" alt="23 報紙頭版編輯風"></a><br><sub>23 報紙頭版編輯風</sub></td>
+<td align="center" width="33%"><a href="samples-html/24-ticket-pass.jpg"><img src="thumbs/24-ticket-pass.jpg" width="100%" alt="24 票券登機證資訊風"></a><br><sub>24 票券登機證資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/25-bento-grid.jpg"><img src="thumbs/25-bento-grid.jpg" width="100%" alt="25 便當格模組資訊風"></a><br><sub>25 便當格模組資訊風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/26-neo-brutalist.jpg"><img src="thumbs/26-neo-brutalist.jpg" width="100%" alt="26 新粗野主義資訊風"></a><br><sub>26 新粗野主義資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/27-clipping-collage.jpg"><img src="thumbs/27-clipping-collage.jpg" width="100%" alt="27 剪報拼貼編輯風"></a><br><sub>27 剪報拼貼編輯風</sub></td>
+<td align="center" width="33%"><a href="samples-html/28-blueprint.jpg"><img src="thumbs/28-blueprint.jpg" width="100%" alt="28 建築藍圖說明風"></a><br><sub>28 建築藍圖說明風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/29-swiss-grid.jpg"><img src="thumbs/29-swiss-grid.jpg" width="100%" alt="29 瑞士國際主義網格風"></a><br><sub>29 瑞士國際主義網格風</sub></td>
+<td align="center" width="33%"><a href="samples-html/30-retro-travel-poster.jpg"><img src="thumbs/30-retro-travel-poster.jpg" width="100%" alt="30 復古旅遊海報風"></a><br><sub>30 復古旅遊海報風</sub></td>
+<td align="center" width="33%"><a href="samples-html/31-do-dont-split.jpg"><img src="thumbs/31-do-dont-split.jpg" width="100%" alt="31 是非對照分欄風"></a><br><sub>31 是非對照分欄風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/32-bauhaus-geometry.jpg"><img src="thumbs/32-bauhaus-geometry.jpg" width="100%" alt="32 包浩斯幾何海報風"></a><br><sub>32 包浩斯幾何海報風</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
