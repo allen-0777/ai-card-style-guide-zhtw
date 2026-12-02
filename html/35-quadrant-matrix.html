@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>35 二軸象限矩陣風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FAFAFA}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:32px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:44px;height:44px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#FAFAFA;color:#111111}
+.tg{position:absolute;left:70px;top:56px;font-size:24px;font-weight:700;letter-spacing:5px;color:#111111}
+h1{position:absolute;left:66px;top:96px;font-size:92px;font-weight:900;letter-spacing:2px;color:#111111;line-height:1.1}
+.q{position:absolute;width:420px;height:400px;padding:30px 30px;font-size:38px;font-weight:700;line-height:1.35;color:#111111}
+.q small{display:block;font-size:24px;font-weight:600;letter-spacing:3px;margin-bottom:10px}
+.ax{position:absolute;font-size:30px;font-weight:800;color:#111111;letter-spacing:4px}
+.lg{position:absolute;left:70px;top:1210px;gap:32px;color:#111111}
+.ft{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#111111}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#FAFAFA|6|6-->
+<!--probe|背景色 右上|#FAFAFA|1073|6-->
+<!--probe|背景色 右下|#FAFAFA|1073|1343-->
+<!--probe|背景色 左下|#FAFAFA|6|1343-->
+<div class="tg">二軸象限矩陣風</div>
+<h1 data-v="#111111" data-k="黑色標題">先做哪一件</h1>
+<div style="position:absolute;left:210px;top:670px;width:700px;height:8px;background:#111111" data-v="#111111" data-k="橫軸"></div>
+<div style="position:absolute;left:556px;top:260px;width:8px;height:840px;background:#111111"></div>
+<div class="q" style="left:126px;top:260px;background:#FFE8A3" data-v="#FFE8A3" data-k="強調格" data-m="mode"><small>有效 且 簡單</small>先做這一件</div>
+<div class="q" style="left:576px;top:260px"><small>有效 但 困難</small>排進本週計畫</div>
+<div class="q" style="left:126px;top:690px"><small>無效 但 簡單</small>有空再順手做</div>
+<div class="q" style="left:576px;top:690px"><small>無效 且 困難</small>直接放掉</div>
+<div class="ax" style="left:60px;top:632px">簡單</div><div class="ax" style="left:920px;top:632px">困難</div>
+<div class="ax" style="left:470px;top:216px">有效</div><div class="ax" style="left:470px;top:1118px">無效</div>
+<svg style="position:absolute;left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350"><path d="M120 674 l20 -16 v32 z M940 674 l-20 -16 v32 z M560 262 l-16 20 h32 z M560 1098 l-16 -20 h32 z" fill="#111111"/></svg>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 底" data-v="#FAFAFA" data-m="mode" style="background:#FAFAFA;border:2px solid #111111;"></i><span>底<br><b>#FAFAFA</b></span></div><div class="lgi"><i class="sw" data-k="色票 軸線" data-v="#111111" data-m="mode" style="background:#111111;border:2px solid #111111;"></i><span>軸線<br><b>#111111</b></span></div><div class="lgi"><i class="sw" data-k="色票 強調格" data-v="#FFE8A3" data-m="mode" style="background:#FFE8A3;border:2px solid #111111;"></i><span>強調格<br><b>#FFE8A3</b></span></div></div><div class="ft"><span>二軸象限矩陣風</span><span>35／52</span></div>
+</div>
+</body>
+</html>

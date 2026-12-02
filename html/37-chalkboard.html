@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>37 黑板粉筆板書風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#6B4F36}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:22px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:19px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:36px;height:36px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#6B4F36;color:#F2F0E6}
+.bd{position:absolute;left:40px;top:40px;width:1000px;height:1270px;background:#1C1C1C}
+.ch{position:absolute;left:0;top:0;width:1080px;height:1350px;filter:url(#chalk)}
+.tg{position:absolute;left:100px;top:90px;font-size:26px;font-weight:600;letter-spacing:6px;color:#F2F0E6}
+h1{position:absolute;left:96px;top:136px;font-size:130px;font-weight:900;color:#F2F0E6;letter-spacing:6px}
+.ul{position:absolute;left:100px;top:300px;width:620px;height:8px;background:#F2D36B}
+.col{position:absolute;top:380px;width:270px;height:330px;border:6px solid #F2F0E6;border-radius:10px;padding:26px 22px}
+.col b{display:block;font-size:48px;font-weight:900;line-height:1.2}
+.col span{display:block;font-size:30px;font-weight:600;margin-top:16px;line-height:1.5;color:#F2F0E6}
+.fm{position:absolute;left:100px;top:800px;font-size:70px;font-weight:900;color:#F2F0E6;letter-spacing:4px}
+.fm em{font-style:normal;color:#F2D36B}
+.dust{position:absolute;right:120px;top:1000px;width:420px;height:70px;background:radial-gradient(ellipse at center,rgba(242,240,230,.18),transparent 70%)}
+.lg{position:absolute;left:100px;top:1090px;gap:26px;color:#F2F0E6}
+.ft{position:absolute;left:100px;right:100px;bottom:70px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#F2F0E6}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|木框色 左上|#6B4F36|6|6-->
+<!--probe|木框色 右下|#6B4F36|1073|1343-->
+<!--probe|黑板色|#1C1C1C|60|1200-->
+<svg width="0" height="0" style="position:absolute"><filter id="chalk" color-interpolation-filters="sRGB" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter></svg>
+<div class="bd" data-v="#1C1C1C" data-k="黑板" data-m="mode"></div>
+<div class="ch"><div class="tg">黑板粉筆板書風</div><h1 data-v="#F2F0E6" data-k="粉筆白標題">板書三步驟</h1><div class="ul" data-v="#F2D36B" data-k="黃色底線"></div><div class="col" style="left:100px;border-color:#7EC8C8"><b style="color:#7EC8C8" data-v="#7EC8C8" data-k="粉筆色 先寫題目">先寫題目</b><span>把問題 抄在板子上</span></div><div class="col" style="left:410px;border-color:#F2D36B"><b style="color:#F2D36B" data-v="#F2D36B" data-k="粉筆色 再拆步驟">再拆步驟</b><span>一步只做一件事</span></div><div class="col" style="left:720px;border-color:#E8A0B8"><b style="color:#E8A0B8" data-v="#E8A0B8" data-k="粉筆色 最後驗算">最後驗算</b><span>把答案 代回去看</span></div>
+<div class="fm">專注 <em>×</em> 時間 = 進度</div></div>
+<div class="dust"></div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 木框" data-v="#6B4F36" data-m="mode" style="background:#6B4F36;border:2px solid #F2F0E6;"></i><span>木框<br><b>#6B4F36</b></span></div><div class="lgi"><i class="sw" data-k="色票 黑板" data-v="#1C1C1C" data-m="mode" style="background:#1C1C1C;border:2px solid #F2F0E6;"></i><span>黑板<br><b>#1C1C1C</b></span></div><div class="lgi"><i class="sw" data-k="色票 粉筆白" data-v="#F2F0E6" data-m="mode" style="background:#F2F0E6;border:2px solid #F2F0E6;"></i><span>粉筆白<br><b>#F2F0E6</b></span></div><div class="lgi"><i class="sw" data-k="色票 黃" data-v="#F2D36B" data-m="mode" style="background:#F2D36B;border:2px solid #F2F0E6;"></i><span>黃<br><b>#F2D36B</b></span></div><div class="lgi"><i class="sw" data-k="色票 青" data-v="#7EC8C8" data-m="mode" style="background:#7EC8C8;border:2px solid #F2F0E6;"></i><span>青<br><b>#7EC8C8</b></span></div><div class="lgi"><i class="sw" data-k="色票 粉" data-v="#E8A0B8" data-m="mode" style="background:#E8A0B8;border:2px solid #F2F0E6;"></i><span>粉<br><b>#E8A0B8</b></span></div></div><div class="ft"><span>黑板粉筆板書風</span><span>37／52</span></div>
+</div>
+</body>
+</html>

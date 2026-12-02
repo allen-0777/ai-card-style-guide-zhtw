@@ -1,6 +1,6 @@
 # AI 圖文卡片風格圖鑑（繁體中文）
 
-給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 32 種。作者：Allen Chan（wowscly）。
+給 Threads、Instagram、Facebook 用的 AI 圖文卡片風格整理，繁體中文、台灣用語，目前收錄 52 種。作者：Allen Chan（wowscly）。
 
 ## 內容
 
@@ -8,7 +8,7 @@
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
-| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張與原始檔，色碼與文件一致 |
+| [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 52，其中 16、21、45 各有兩張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
 
 ## 樣張預覽
@@ -73,6 +73,41 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="samples-html/32-bauhaus-geometry.jpg"><img src="thumbs/32-bauhaus-geometry.jpg" width="100%" alt="32 包浩斯幾何海報風"></a><br><sub>32 包浩斯幾何海報風</sub></td>
+<td align="center" width="33%"><a href="samples-html/33-receipt-list.jpg"><img src="thumbs/33-receipt-list.jpg" width="100%" alt="33 收據小票清單風"></a><br><sub>33 收據小票清單風</sub></td>
+<td align="center" width="33%"><a href="samples-html/34-sticky-wall.jpg"><img src="thumbs/34-sticky-wall.jpg" width="100%" alt="34 便利貼牆筆記風"></a><br><sub>34 便利貼牆筆記風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/35-quadrant-matrix.jpg"><img src="thumbs/35-quadrant-matrix.jpg" width="100%" alt="35 二軸象限矩陣風"></a><br><sub>35 二軸象限矩陣風</sub></td>
+<td align="center" width="33%"><a href="samples-html/36-terminal.jpg"><img src="thumbs/36-terminal.jpg" width="100%" alt="36 終端機指令風"></a><br><sub>36 終端機指令風</sub></td>
+<td align="center" width="33%"><a href="samples-html/37-chalkboard.jpg"><img src="thumbs/37-chalkboard.jpg" width="100%" alt="37 黑板粉筆板書風"></a><br><sub>37 黑板粉筆板書風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/38-pixel-game-ui.jpg"><img src="thumbs/38-pixel-game-ui.jpg" width="100%" alt="38 像素遊戲介面風"></a><br><sub>38 像素遊戲介面風</sub></td>
+<td align="center" width="33%"><a href="samples-html/39-menu-price-list.jpg"><img src="thumbs/39-menu-price-list.jpg" width="100%" alt="39 菜單價目表風"></a><br><sub>39 菜單價目表風</sub></td>
+<td align="center" width="33%"><a href="samples-html/40-checklist-card.jpg"><img src="thumbs/40-checklist-card.jpg" width="100%" alt="40 打勾清單卡風"></a><br><sub>40 打勾清單卡風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/41-kanban-board.jpg"><img src="thumbs/41-kanban-board.jpg" width="100%" alt="41 看板三欄風"></a><br><sub>41 看板三欄風</sub></td>
+<td align="center" width="33%"><a href="samples-html/42-tier-list.jpg"><img src="thumbs/42-tier-list.jpg" width="100%" alt="42 S/A/B/C 排名階層表風"></a><br><sub>42 S/A/B/C 排名階層表風</sub></td>
+<td align="center" width="33%"><a href="samples-html/43-index-card.jpg"><img src="thumbs/43-index-card.jpg" width="100%" alt="43 索引卡風"></a><br><sub>43 索引卡風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/44-mind-map.jpg"><img src="thumbs/44-mind-map.jpg" width="100%" alt="44 心智圖放射風"></a><br><sub>44 心智圖放射風</sub></td>
+<td align="center" width="33%"><a href="samples-html/45a-isometric-annotation.jpg"><img src="thumbs/45a-isometric-annotation.jpg" width="100%" alt="45a 等距工程註解風 組裝註解"></a><br><sub>45a 等距工程註解風 組裝註解</sub></td>
+<td align="center" width="33%"><a href="samples-html/45b-isometric-exploded.jpg"><img src="thumbs/45b-isometric-exploded.jpg" width="100%" alt="45b 等距工程註解風 爆炸分解"></a><br><sub>45b 等距工程註解風 爆炸分解</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/46-periodic-grid.jpg"><img src="thumbs/46-periodic-grid.jpg" width="100%" alt="46 元素週期表網格風"></a><br><sub>46 元素週期表網格風</sub></td>
+<td align="center" width="33%"><a href="samples-html/47-vintage-stamp.jpg"><img src="thumbs/47-vintage-stamp.jpg" width="100%" alt="47 復古郵票資訊風"></a><br><sub>47 復古郵票資訊風</sub></td>
+<td align="center" width="33%"><a href="samples-html/48-cork-board.jpg"><img src="thumbs/48-cork-board.jpg" width="100%" alt="48 偵探軟木釘板風"></a><br><sub>48 偵探軟木釘板風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/49-cornell-notes.jpg"><img src="thumbs/49-cornell-notes.jpg" width="100%" alt="49 康乃爾筆記學習卡風"></a><br><sub>49 康乃爾筆記學習卡風</sub></td>
+<td align="center" width="33%"><a href="samples-html/50-cutout-letter-poster.jpg"><img src="thumbs/50-cutout-letter-poster.jpg" width="100%" alt="50 鏤空大字景框海報風"></a><br><sub>50 鏤空大字景框海報風</sub></td>
+<td align="center" width="33%"><a href="samples-html/51-pop-halftone-sticker.jpg"><img src="thumbs/51-pop-halftone-sticker.jpg" width="100%" alt="51 普普半色調貼紙字海報風"></a><br><sub>51 普普半色調貼紙字海報風</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="samples-html/52-trifold-zine.jpg"><img src="thumbs/52-trifold-zine.jpg" width="100%" alt="52 三摺小誌展開風"></a><br><sub>52 三摺小誌展開風</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>36 終端機指令風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#0C0C0C}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:22px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:19px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:36px;height:36px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#0C0C0C;color:#00FF41;font-family:"SFMono-Regular","Menlo","Consolas","Courier New","Noto Sans Mono CJK TC","Noto Sans TC",monospace}
+.tg{position:absolute;left:80px;top:60px;font-size:24px;font-weight:700;letter-spacing:5px;color:#FFB000;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1{position:absolute;left:76px;top:100px;font-size:80px;font-weight:900;color:#00FF41;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.pn{position:absolute;left:70px;top:250px;width:940px;height:800px;background:#1A1A1A;border:4px solid #2D2D2D;border-radius:22px;overflow:hidden}
+.bar{height:62px;border-bottom:4px solid #2D2D2D;display:flex;align-items:center;gap:14px;padding:0 24px;font-size:22px;color:#00FF41;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:600}
+.bar i{width:20px;height:20px;border-radius:50%;display:block}
+.ln{font-size:34px;line-height:1.5;padding:0 36px;white-space:nowrap;font-weight:600}
+.pm{color:#FFB000}
+.cm{color:#2E8B2E}
+.ok{color:#00FF41}
+.cur{display:inline-block;width:20px;height:38px;background:#00FF41;vertical-align:-6px}
+.lg{position:absolute;left:70px;top:1100px;gap:22px;color:#00FF41;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.ft{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#00FF41;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#0C0C0C|6|6-->
+<!--probe|背景色 右上|#0C0C0C|1073|6-->
+<!--probe|背景色 右下|#0C0C0C|1073|1343-->
+<!--probe|背景色 左下|#0C0C0C|6|1343-->
+<div class="tg">終端機指令風</div>
+<h1 data-v="#00FF41" data-k="綠色標題">一行就解決</h1>
+<div class="pn" data-v="#1A1A1A" data-k="面板" data-m="mode"><div class="bar"><i style="background:#FFB000" data-v="#FFB000" data-k="琥珀圓點" data-m="mode"></i><i style="background:#00FF41"></i><i style="background:#2E8B2E"></i><span>虛構終端機視窗</span></div><div class="ln cm" data-v="#2E8B2E" data-k="暗綠註解" ># 終端機指令風　虛構指令</div><div class="ln"><span class="pm">$ </span><span style="color:#00FF41">mkdir 今日筆記</span></div><div class="ln ok">已建立 今日筆記</div><div class="ln"><span class="pm">$ </span><span style="color:#00FF41">cd 今日筆記</span></div><div class="ln"><span class="pm">$ </span><span style="color:#00FF41">ls</span></div><div class="ln ok">重點.txt　例子.txt　待辦.txt</div><div class="ln"><span class="pm">$ </span><span style="color:#00FF41">cat 重點.txt</span></div><div class="ln ok">1 先寫結論</div><div class="ln ok">2 再補一個例子</div><div class="ln cm"># 全部做完就收工</div><div class="ln"><span class="pm">$ </span><span style="color:#00FF41">echo 完成</span></div><div class="ln ok">完成</div><div class="ln"><span class="pm">$ </span><span class="cur" data-v="#00FF41" data-k="綠色游標" data-m="mode"></span></div></div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 底" data-v="#0C0C0C" data-m="mode" style="background:#0C0C0C;border:2px solid #2D2D2D;"></i><span>底<br><b>#0C0C0C</b></span></div><div class="lgi"><i class="sw" data-k="色票 面板" data-v="#1A1A1A" data-m="mode" style="background:#1A1A1A;border:2px solid #2D2D2D;"></i><span>面板<br><b>#1A1A1A</b></span></div><div class="lgi"><i class="sw" data-k="色票 邊" data-v="#2D2D2D" data-m="mode" style="background:#2D2D2D;border:2px solid #2D2D2D;"></i><span>邊<br><b>#2D2D2D</b></span></div><div class="lgi"><i class="sw" data-k="色票 綠" data-v="#00FF41" data-m="mode" style="background:#00FF41;border:2px solid #2D2D2D;"></i><span>綠<br><b>#00FF41</b></span></div><div class="lgi"><i class="sw" data-k="色票 暗綠" data-v="#2E8B2E" data-m="mode" style="background:#2E8B2E;border:2px solid #2D2D2D;"></i><span>暗綠<br><b>#2E8B2E</b></span></div><div class="lgi"><i class="sw" data-k="色票 琥珀" data-v="#FFB000" data-m="mode" style="background:#FFB000;border:2px solid #2D2D2D;"></i><span>琥珀<br><b>#FFB000</b></span></div></div><div class="ft"><span>終端機指令風</span><span>36／52</span></div>
+</div>
+</body>
+</html>
