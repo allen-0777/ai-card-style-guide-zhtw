@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>06 單主色加黑白統一色調風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F4F4EE}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:30px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:44px;height:44px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F4F4EE;
+ background-image:linear-gradient(rgba(17,17,17,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(17,17,17,.09) 2px,transparent 2px);background-size:45px 45px;background-position:20px 20px;color:#111111}
+.frame{position:absolute;left:80px;right:80px;top:70px;border:14px solid #1FB5C9;background:#F4F4EE;padding:26px 40px}
+.frame .s{font-size:28px;font-weight:700;letter-spacing:4px;color:#111111}
+.frame h1{font-size:96px;font-weight:900;line-height:1.15;color:#111111;margin-top:6px}
+.big{position:absolute;left:70px;top:350px;font-size:560px;line-height:1;font-weight:900;color:#1FB5C9}
+.rows{position:absolute;left:520px;top:450px;display:flex;flex-direction:column;gap:46px}
+.row{display:flex;align-items:center;gap:26px;font-size:62px;font-weight:800;color:#111111}
+.row i{display:block;width:34px;height:34px;border-radius:50%;background:#1FB5C9;flex:none}
+.fig{position:absolute;left:530px;top:850px}
+.lg{position:absolute;left:80px;top:1180px;gap:30px;color:#111111;width:920px;justify-content:space-between}
+.foot{position:absolute;left:80px;right:80px;bottom:30px;display:flex;justify-content:space-between;font-size:26px;font-weight:700;color:#111111}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F4F4EE|6|6-->
+<!--probe|背景色 右上|#F4F4EE|1073|6-->
+
+<div class="frame" data-v="#1FB5C9" data-k="主色粗框" data-m="has"><div class="s">單主色加黑白統一色調風</div><h1>三種配色就夠用</h1></div>
+<div class="big" data-v="#1FB5C9" data-k="主色大數字">3</div>
+<div class="rows"><div class="row"><i data-v="#1FB5C9" data-k="主色圓點" data-m="mode"></i>一個主色</div><div class="row"><i data-v="#1FB5C9" data-k="主色圓點" data-m="mode"></i>黑與白</div><div class="row"><i data-v="#1FB5C9" data-k="主色圓點" data-m="mode"></i>其餘留白</div></div>
+<svg class="fig" width="470" height="300" viewBox="0 0 470 300" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<rect x="150" y="14" width="86" height="76" rx="22" fill="#F4F4EE"/>
+<circle cx="180" cy="50" r="4.5" fill="#111111" stroke="none"/><circle cx="206" cy="50" r="4.5" fill="#111111" stroke="none"/>
+<path d="M193 96 V190"/><path d="M193 124 L120 160"/><path d="M193 124 L268 160"/><path d="M193 190 L150 280"/><path d="M193 190 L240 280"/>
+<rect x="30" y="140" width="64" height="86" rx="10" fill="#F4F4EE" transform="rotate(-10 62 183)"/>
+<rect x="250" y="140" width="64" height="86" rx="10" fill="#1FB5C9" transform="rotate(8 282 183)"/>
+<rect x="326" y="170" width="64" height="86" rx="10" fill="#F4F4EE" transform="rotate(-4 358 213)"/>
+</svg>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 米白底" data-v="#F4F4EE" data-m="mode" style="background:#F4F4EE;border:2px solid #111111;"></i><span>米白底<br><b>#F4F4EE</b></span></div><div class="lgi"><i class="sw" data-k="色票 近黑" data-v="#111111" data-m="mode" style="background:#111111;border:2px solid #111111;"></i><span>近黑<br><b>#111111</b></span></div><div class="lgi"><i class="sw" data-k="色票 單一主色" data-v="#1FB5C9" data-m="mode" style="background:#1FB5C9;border:2px solid #111111;"></i><span>單一主色<br><b>#1FB5C9</b></span></div></div>
+<div class="foot"><span>示範　01／03</span><span>06／22</span></div>
+
+</div>
+</body>
+</html>

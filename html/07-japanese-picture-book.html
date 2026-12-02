@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>07 日系繪本風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FFFCF6}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:20px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:44px;height:44px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#FFFCF6;color:#3E3A39}
+.frame{position:absolute;left:34px;top:34px;width:1012px;height:1282px;border:3px solid #3E3A39;border-radius:64px}
+.tag{position:absolute;left:100px;top:90px;font-size:30px;font-weight:700;letter-spacing:4px;color:#3E3A39}
+h1{position:absolute;left:100px;top:150px;font-size:104px;font-weight:700;line-height:1.15;color:#3E3A39}
+h1 .hl{background:linear-gradient(transparent 52%,#F6D27A 52%,#F6D27A 94%,transparent 94%);padding:0 6px}
+.ill{position:absolute;left:100px;top:410px}
+.cap{position:absolute;left:100px;top:950px;font-size:48px;font-weight:600;color:#3E3A39}
+.lg{position:absolute;left:100px;top:1050px;width:920px;flex-wrap:wrap;gap:22px 8px;color:#3E3A39}
+.lgi{width:300px}
+.foot{position:absolute;left:100px;right:100px;bottom:80px;display:flex;justify-content:space-between;font-size:26px;font-weight:700;color:#3E3A39}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 框外左上|#FFFCF6|6|6-->
+<!--probe|背景色 框外右下|#FFFCF6|1073|1343-->
+<!--probe|背景色 框內|#FFFCF6|1040|160-->
+<div class="frame"></div>
+<div class="tag">日系繪本風</div>
+<h1 data-v="#3E3A39" data-k="墨灰標題字">今天先走<br><span class="hl">一小段</span></h1>
+<svg class="ill" width="880" height="520" viewBox="0 0 880 520" stroke="#3E3A39" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="4" y="4" width="872" height="512" rx="44" fill="#A8D3E6" data-v="#A8D3E6" data-k="水色天空" data-m="has"/>
+<circle cx="700" cy="120" r="64" fill="#F6D27A" data-v="#F6D27A" data-k="山吹黃太陽" data-m="mode"/>
+<path d="M120 120 q0 -46 52 -46 q22 -34 66 -16 q52 -6 60 40 q40 4 36 40 H100 q-34 0 -34 -34 q0 -20 24 -22 q6 -2 30 -2 z" fill="#FFFCF6" stroke-width="4"/>
+<clipPath id="cl"><rect x="4" y="4" width="872" height="512" rx="44"/></clipPath>
+<g clip-path="url(#cl)">
+<path d="M-10 400 Q220 250 440 360 T900 300 V540 H-10 z" fill="#B9DAA5" data-v="#B9DAA5" data-k="若竹綠丘陵" data-m="has"/>
+<path d="M300 540 Q450 420 640 395 Q780 380 900 345 V540 z" fill="#FFFCF6"/>
+</g>
+<rect x="4" y="4" width="872" height="512" rx="44" fill="none"/>
+<rect x="150" y="260" width="22" height="130" fill="#3E3A39" stroke="none"/>
+<circle cx="161" cy="230" r="76" fill="#B9DAA5" stroke="#3E3A39"/>
+<circle cx="132" cy="214" r="10" fill="#F2A497" stroke="none"/><circle cx="196" cy="246" r="10" fill="#F2A497" stroke="none"/><circle cx="168" cy="188" r="10" fill="#F2A497" stroke="none"/>
+<!-- 背包小角色 -->
+<g transform="translate(470 250)">
+<path d="M-4 150 l-30 40" fill="none"/><path d="M72 150 l24 40" fill="none"/>
+<rect x="-30" y="0" width="120" height="156" rx="46" fill="#F2A497" data-v="#F2A497" data-k="珊瑚粉背包" data-m="has"/>
+<path d="M-24 52 H84" fill="none"/>
+<rect x="-12" y="74" width="84" height="56" rx="22" fill="#F6D27A" stroke-width="4"/>
+<circle cx="18" cy="30" r="5" fill="#3E3A39" stroke="none"/><circle cx="46" cy="30" r="5" fill="#3E3A39" stroke="none"/>
+</g>
+</svg>
+<div class="cap">走完再決定要不要走下一段</div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 和紙白" data-v="#FFFCF6" data-m="mode" style="background:#FFFCF6;border:2px solid #3E3A39;"></i><span>和紙白<br><b>#FFFCF6</b></span></div><div class="lgi"><i class="sw" data-k="色票 墨灰" data-v="#3E3A39" data-m="mode" style="background:#3E3A39;border:2px solid #3E3A39;"></i><span>墨灰<br><b>#3E3A39</b></span></div><div class="lgi"><i class="sw" data-k="色票 珊瑚粉" data-v="#F2A497" data-m="mode" style="background:#F2A497;border:2px solid #3E3A39;"></i><span>珊瑚粉<br><b>#F2A497</b></span></div><div class="lgi"><i class="sw" data-k="色票 山吹黃" data-v="#F6D27A" data-m="mode" style="background:#F6D27A;border:2px solid #3E3A39;"></i><span>山吹黃<br><b>#F6D27A</b></span></div><div class="lgi"><i class="sw" data-k="色票 水色" data-v="#A8D3E6" data-m="mode" style="background:#A8D3E6;border:2px solid #3E3A39;"></i><span>水色<br><b>#A8D3E6</b></span></div><div class="lgi"><i class="sw" data-k="色票 若竹綠" data-v="#B9DAA5" data-m="mode" style="background:#B9DAA5;border:2px solid #3E3A39;"></i><span>若竹綠<br><b>#B9DAA5</b></span></div></div>
+<div class="foot"><span>示範卡 日系繪本風</span><span>07／22</span></div>
+
+</div>
+</body>
+</html>

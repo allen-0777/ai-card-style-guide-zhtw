@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>08 簡約白底封面風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FFFFFF}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:50px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:26px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:48px;height:48px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#FFFFFF;color:#1A1A1A}
+.tag{position:absolute;left:100px;top:100px;font-size:30px;font-weight:600;letter-spacing:8px;color:#1A1A1A}
+.line{position:absolute;left:100px;right:100px;height:2px;background:#D0D0D0}
+h1{position:absolute;left:100px;top:260px;font-size:128px;font-weight:700;line-height:1.2;color:#1A1A1A;letter-spacing:-2px}
+.sub{position:absolute;left:100px;top:840px;font-size:44px;font-weight:400;line-height:1.6;color:#1A1A1A}
+.lg{position:absolute;left:100px;top:1100px;gap:50px;color:#1A1A1A}
+.foot{position:absolute;left:100px;right:100px;bottom:50px;display:flex;justify-content:space-between;font-size:26px;font-weight:600;letter-spacing:4px;color:#1A1A1A}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#FFFFFF|6|6-->
+<!--probe|背景色 右上|#FFFFFF|1073|6-->
+
+<div class="tag">簡約白底封面風</div>
+<div class="line" style="top:170px" data-v="#D0D0D0" data-k="中灰分隔線上"></div>
+<h1 data-v="#1A1A1A" data-k="近黑標題字">從最簡單<br>的那一步<br>開始</h1>
+<div class="line" style="top:790px" data-v="#D0D0D0" data-k="中灰分隔線中"></div>
+<div class="sub">只放一個標題和一句話<br>剩下的全部留白</div>
+<div class="line" style="top:1050px"></div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 純白底" data-v="#FFFFFF" data-m="mode" style="background:#FFFFFF;border:2px solid #1A1A1A;"></i><span>純白底<br><b>#FFFFFF</b></span></div><div class="lgi"><i class="sw" data-k="色票 近黑字" data-v="#1A1A1A" data-m="mode" style="background:#1A1A1A;border:2px solid #1A1A1A;"></i><span>近黑字<br><b>#1A1A1A</b></span></div><div class="lgi"><i class="sw" data-k="色票 中灰線" data-v="#D0D0D0" data-m="mode" style="background:#D0D0D0;border:2px solid #1A1A1A;"></i><span>中灰線<br><b>#D0D0D0</b></span></div></div>
+<div class="line" style="top:1250px"></div>
+<div class="foot"><span>示範封面</span><span>08／22</span></div>
+
+</div>
+</body>
+</html>

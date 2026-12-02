@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>01 藍奶油概念圖風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FAF8F3}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:6px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:38px;height:38px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#FAF8F3;
+ background-image:radial-gradient(circle,rgba(31,41,55,.14) 2px,transparent 2.5px);background-size:36px 36px;padding:64px 80px 0}
+.tag{display:inline-block;font-size:30px;font-weight:700;color:#3B6FD8;letter-spacing:6px}
+h1{font-size:92px;line-height:1.16;font-weight:900;color:#1F2937;margin-top:14px;letter-spacing:2px}
+.stack{margin-top:36px;display:flex;flex-direction:column;align-items:center}
+.node{width:920px;height:136px;background:#fff;border-radius:28px;display:flex;align-items:center;gap:30px;padding:0 44px;font-size:54px;font-weight:800;color:#1F2937;box-shadow:0 3px 0 rgba(31,41,55,.10)}
+.node .n{flex:none;width:72px;height:72px;border-radius:50%;background:#3B6FD8;color:#fff;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.node.deep{background:#1E3A8A;color:#fff}
+.node.deep .n{background:#fff;color:#1E3A8A}
+.hl{background:linear-gradient(transparent 38%,#D3E1FA 38%,#D3E1FA 94%,transparent 94%);padding:0 6px}
+.arrow{display:block;width:130px;height:90px}
+.info{margin-top:34px;width:920px;height:92px;border-radius:46px;background:#fff;border:4px solid #3B6FD8;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;color:#1F2937}
+.lg{margin-top:44px;width:920px;justify-content:space-between;color:#1F2937}
+.foot{position:absolute;left:80px;right:80px;bottom:40px;display:flex;justify-content:space-between;font-size:28px;font-weight:700;color:#1F2937}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#FAF8F3|6|6-->
+<!--probe|背景色 右上|#FAF8F3|1073|6-->
+
+<div class="tag" data-v="#3B6FD8" data-k="標籤主色字">藍奶油概念圖風</div>
+<h1 data-v="#1F2937" data-k="標題字色">把步驟拆成<br>三塊就好懂</h1>
+<div class="stack">
+ <div class="node"><span class="n">1</span><span>先想清楚目標</span></div>
+ <svg class="arrow" viewBox="0 0 130 90"><line data-v="#3B6FD8" data-k="箭頭" x1="65" y1="2" x2="65" y2="52" stroke="#3B6FD8" stroke-width="16" stroke-linecap="butt"/><polygon data-v="#3B6FD8" data-k="箭頭頭" points="20,48 110,48 65,88" fill="#3B6FD8"/></svg>
+ <div class="node"><span class="n">2</span><span class="hl" data-v="#D3E1FA" data-k="螢光帶（全張僅此一處）">列出最小步驟</span></div>
+ <svg class="arrow" viewBox="0 0 130 90"><line data-v="#3B6FD8" data-k="箭頭" x1="65" y1="2" x2="65" y2="52" stroke="#3B6FD8" stroke-width="16" stroke-linecap="butt"/><polygon data-v="#3B6FD8" data-k="箭頭頭" points="20,48 110,48 65,88" fill="#3B6FD8"/></svg>
+ <div class="node deep" data-v="#1E3A8A" data-k="重點方塊" data-m="mode"><span class="n">3</span><span>實際做一次</span></div>
+</div>
+<div class="info" data-k="資訊提示列">一張卡片只講一件事</div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 底色" data-v="#FAF8F3" data-m="mode" style="background:#FAF8F3;border:2px solid #1F2937;"></i><span>底色<br><b>#FAF8F3</b></span></div><div class="lgi"><i class="sw" data-k="色票 字色" data-v="#1F2937" data-m="mode" style="background:#1F2937;border:2px solid #1F2937;"></i><span>字色<br><b>#1F2937</b></span></div><div class="lgi"><i class="sw" data-k="色票 主色" data-v="#3B6FD8" data-m="mode" style="background:#3B6FD8;border:2px solid #1F2937;"></i><span>主色<br><b>#3B6FD8</b></span></div><div class="lgi"><i class="sw" data-k="色票 重點方塊" data-v="#1E3A8A" data-m="mode" style="background:#1E3A8A;border:2px solid #1F2937;"></i><span>重點方塊<br><b>#1E3A8A</b></span></div><div class="lgi"><i class="sw" data-k="色票 螢光帶" data-v="#D3E1FA" data-m="mode" style="background:#D3E1FA;border:2px solid #1F2937;"></i><span>螢光帶<br><b>#D3E1FA</b></span></div></div>
+<div class="foot"><span>示範卡 藍奶油風</span><span>01／22</span></div>
+
+</div>
+</body>
+</html>

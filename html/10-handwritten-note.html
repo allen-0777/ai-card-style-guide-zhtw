@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>10 手寫筆記風封面</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F7F4EA}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:36px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:26px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:48px;height:48px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F7F4EA;color:#2A2A2A;
+ background-image:repeating-linear-gradient(180deg,rgba(42,42,42,0) 0 79px,rgba(42,42,42,.10) 79px 81px);background-position:0 30px}
+.hole{position:absolute;left:36px;width:44px;height:44px;border-radius:50%;background:#EDE9DA;border:2px solid rgba(42,42,42,.18)}
+.margin{position:absolute;left:150px;top:0;width:3px;height:1350px;background:rgba(42,42,42,.14)}
+.hand{filter:url(#wob)}
+.tag{position:absolute;left:210px;top:110px;font-size:40px;font-weight:500;color:#2A2A2A;transform:rotate(-1.5deg)}
+h1{position:absolute;left:200px;top:230px;font-size:132px;font-weight:700;line-height:1.28;color:#2A2A2A;transform:rotate(-2deg);transform-origin:left top}
+h1 .hl{background:linear-gradient(transparent 38%,#C9E8B8 38%,#C9E8B8 92%,transparent 92%);padding:0 10px}
+.todo{position:absolute;left:210px;top:690px;font-size:56px;font-weight:500;line-height:1.7;color:#2A2A2A;transform:rotate(-1deg);transform-origin:left top}
+.todo div{display:flex;align-items:center;gap:26px}
+.todo i{display:block;width:44px;height:44px;border:5px solid #2A2A2A;border-radius:8px;flex:none}
+.arrow{position:absolute;left:560px;top:1000px}
+.lg{position:absolute;left:210px;top:1130px;gap:36px;color:#2A2A2A}
+.foot{position:absolute;left:210px;right:80px;bottom:60px;display:flex;justify-content:space-between;font-size:28px;font-weight:600;color:#2A2A2A}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 橫線之間 左|#F7F4EA|1000|50-->
+<!--probe|背景色 橫線之間 右|#F7F4EA|1040|490-->
+<!--probe|背景色 橫線之間 下|#F7F4EA|900|1320-->
+<svg width="0" height="0" style="position:absolute"><filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></svg>
+<div class="hole" style="top:200px"></div><div class="hole" style="top:640px"></div><div class="hole" style="top:1080px"></div><div class="margin"></div>
+<div class="tag hand">手寫筆記風封面</div>
+<h1 class="hand" data-v="#2A2A2A" data-k="墨字標題">先把想法<br><span class="hl" data-v="#C9E8B8" data-k="淡綠螢光筆" data-m="has">畫出來</span></h1>
+<div class="todo hand"><div><i></i>寫一句話</div><div><i></i>畫一個框</div><div><i></i>圈起重點</div></div>
+<svg class="arrow hand" width="420" height="110" viewBox="0 0 420 110" fill="none" stroke="#2A2A2A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 70 C110 10 230 110 380 40"/><path d="M340 20 L384 40 L350 74"/></svg>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 紙白底" data-v="#F7F4EA" data-m="mode" style="background:#F7F4EA;border:2px solid #2A2A2A;"></i><span>紙白底<br><b>#F7F4EA</b></span></div><div class="lgi"><i class="sw" data-k="色票 墨字" data-v="#2A2A2A" data-m="mode" style="background:#2A2A2A;border:2px solid #2A2A2A;"></i><span>墨字<br><b>#2A2A2A</b></span></div><div class="lgi"><i class="sw" data-k="色票 淡綠螢光" data-v="#C9E8B8" data-m="mode" style="background:#C9E8B8;border:2px solid #2A2A2A;"></i><span>淡綠螢光<br><b>#C9E8B8</b></span></div></div>
+<div class="foot"><span>示範封面</span><span>10／22</span></div>
+
+</div>
+</body>
+</html>

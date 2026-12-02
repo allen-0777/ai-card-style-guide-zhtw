@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>12 高階工作流系統卡風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F7F8FA}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:34px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:22px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:40px;height:40px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#F7F8FA;color:#1A1D23}
+.tag{position:absolute;left:60px;top:54px;font-size:24px;font-weight:600;letter-spacing:3px;color:#1A1D23}
+h1{position:absolute;left:60px;top:96px;font-size:58px;font-weight:600;color:#1A1D23;letter-spacing:1px}
+.sub{position:absolute;left:60px;top:176px;font-size:26px;font-weight:400;color:#1A1D23}
+.chips{position:absolute;right:60px;top:60px;display:flex;gap:12px}
+.chip{font-size:22px;font-weight:600;padding:6px 18px;border-radius:999px}
+.ok{background:#DCEFE3;color:#1F6B43}.warn{background:#FBEBC8;color:#8A5A0B}
+.in{position:absolute;left:60px;top:250px;width:230px;height:650px;background:#FFFFFF;border:2px solid #D5DAE2;border-radius:20px;padding:22px 20px}
+.in h3{font-size:22px;font-weight:600;letter-spacing:3px;color:#1A1D23;margin-bottom:14px}
+.in div.s{border:2px solid #D5DAE2;border-radius:12px;padding:12px 12px;font-size:24px;margin-bottom:14px;color:#1A1D23}
+.arrowR{position:absolute;left:292px;top:291px}
+.steps{position:absolute;left:330px;top:250px;width:690px}
+.step{position:relative;height:112px;background:#FFFFFF;border:2px solid #D5DAE2;border-radius:20px;margin-bottom:22px;padding:14px 22px 0 100px}
+.step .n{position:absolute;left:22px;top:26px;width:56px;height:56px;border-radius:50%;background:#2F6FED;color:#FFFFFF;font-size:30px;font-weight:700;text-align:center;line-height:56px}
+.step b{font-size:30px;font-weight:600;color:#1A1D23}
+.step p{font-size:22px;margin-top:6px;color:#1A1D23;font-weight:400}
+.step p span{color:#2F6FED;font-weight:600;margin-right:6px}
+.step p em{font-style:normal;margin-right:18px}
+.step .dn{position:absolute;left:38px;bottom:-20px}
+.step .dec{position:absolute;right:22px;top:18px;font-size:20px;font-weight:600;border:2px solid #2F6FED;color:#2F6FED;padding:2px 12px;border-radius:8px}
+.bot{position:absolute;left:60px;top:935px;width:960px;display:flex;gap:20px}
+.bc{flex:1;height:180px;background:#FFFFFF;border:2px solid #D5DAE2;border-radius:20px;padding:18px 22px}
+.bc h3{font-size:22px;font-weight:600;letter-spacing:3px;color:#2F6FED;margin-bottom:8px}
+.bc p{font-size:24px;line-height:1.45;color:#1A1D23}
+.lg{position:absolute;left:60px;top:1150px;gap:34px;color:#1A1D23}
+.foot{position:absolute;left:60px;right:60px;bottom:30px;display:flex;justify-content:space-between;font-size:24px;font-weight:600;color:#1A1D23}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#F7F8FA|6|6-->
+<!--probe|背景色 右上|#F7F8FA|1073|6-->
+<!--probe|背景色 底部|#F7F8FA|540|1230-->
+
+<div class="tag">高階工作流系統卡風　示範</div>
+<h1 data-v="#1A1D23" data-k="標題近黑">週報整理流程</h1>
+<div class="sub">把零散紀錄收成一份週報 五步 每步有角色與產出</div>
+<div class="chips"><span class="chip ok">狀態 穩定</span><span class="chip warn">風險 資料缺漏</span></div>
+<div class="in"><h3>輸入來源</h3><div class="s">會議紀錄</div><div class="s">待辦清單</div><div class="s">進度表</div></div>
+<svg class="arrowR" width="36" height="30" viewBox="0 0 36 30"><path d="M4 15H30M20 6L30 15L20 24" fill="none" stroke="#2F6FED" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="steps"><div class="step"><div class="n" data-v="#2F6FED" data-k="編號圓標 強調藍" data-m="mode">1</div><b>收集</b><p><span>角色</span><em>整理員</em><span>工具</span><em>表格</em><span>產出</span><em>原始清單</em></p><svg class="dn" width="20" height="20" viewBox="0 0 20 20"><path d="M10 2V16M4 10L10 16L16 10" fill="none" stroke="#2F6FED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="step"><div class="n" >2</div><b>分類</b><p><span>角色</span><em>整理員</em><span>工具</span><em>標籤</em><span>產出</span><em>分組清單</em></p><svg class="dn" width="20" height="20" viewBox="0 0 20 20"><path d="M10 2V16M4 10L10 16L16 10" fill="none" stroke="#2F6FED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="step"><div class="n" >3</div><b>確認</b><div class="dec">判斷點</div><p><span>角色</span><em>負責人</em><span>工具</span><em>檢查表</em><span>產出</span><em>補件或通過</em></p><svg class="dn" width="20" height="20" viewBox="0 0 20 20"><path d="M10 2V16M4 10L10 16L16 10" fill="none" stroke="#2F6FED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="step"><div class="n" >4</div><b>撰寫</b><p><span>角色</span><em>撰稿人</em><span>工具</span><em>範本</em><span>產出</span><em>週報草稿</em></p><svg class="dn" width="20" height="20" viewBox="0 0 20 20"><path d="M10 2V16M4 10L10 16L16 10" fill="none" stroke="#2F6FED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="step"><div class="n" >5</div><b>審稿</b><p><span>角色</span><em>審稿人</em><span>工具</span><em>清單</em><span>產出</span><em>定稿</em></p></div></div>
+<div class="bot"><div class="bc"><h3>工具</h3><p>表格 標籤 範本<br>檢查表</p></div><div class="bc"><h3>守則</h3><p>一步只做一件事<br>每步都要有產出</p></div><div class="bc"><h3>成功指標</h3><p>五步全部走完<br>週五前交出定稿</p></div></div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 底" data-v="#F7F8FA" data-m="mode" style="background:#F7F8FA;border:2px solid #D5DAE2;"></i><span>底<br><b>#F7F8FA</b></span></div><div class="lgi"><i class="sw" data-k="色票 標題近黑" data-v="#1A1D23" data-m="mode" style="background:#1A1D23;border:2px solid #D5DAE2;"></i><span>標題近黑<br><b>#1A1D23</b></span></div><div class="lgi"><i class="sw" data-k="色票 強調藍" data-v="#2F6FED" data-m="mode" style="background:#2F6FED;border:2px solid #D5DAE2;"></i><span>強調藍<br><b>#2F6FED</b></span></div><div class="lgi"><i class="sw" data-k="色票 細線" data-v="#D5DAE2" data-m="mode" style="background:#D5DAE2;border:2px solid #D5DAE2;"></i><span>細線<br><b>#D5DAE2</b></span></div></div>
+<div class="foot"><span>示範卡 高階工作流系統卡風</span><span>12／22</span></div>
+
+</div>
+</body>
+</html>

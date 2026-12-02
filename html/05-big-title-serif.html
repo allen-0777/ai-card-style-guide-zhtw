@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>05 超大標題加斜體襯線風</title>
+<!-- 風格示意卡（HTML/CSS）。尺寸 1080 x 1350。內嵌 CSS，無外部連結與外部字體；字體走系統中文字體 fallback。
+     data-v 屬性標出該元素預期使用的色碼，供取樣驗證，不影響畫面。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#0E1A33}
+body{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden}
+.lg{display:flex;gap:40px}
+.lgi{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1.25;font-weight:600}
+.lgi .sw{display:block;width:40px;height:40px;flex:none;border-radius:8px}
+.lgi b{font-weight:800;letter-spacing:.5px;font-variant-numeric:tabular-nums}
+
+.card{background:#0E1A33;color:#F4EFE6}
+.ridge{position:absolute;left:0;bottom:0}
+.top{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;font-size:26px;font-weight:600;letter-spacing:10px;color:#F4EFE6}
+.name{position:absolute;left:80px;top:130px;font-size:30px;font-weight:700;letter-spacing:6px;color:#F4EFE6}
+h1{position:absolute;left:80px;top:330px;font-size:176px;line-height:1.08;font-weight:900;color:#F4EFE6;letter-spacing:2px}
+.it{position:absolute;left:84px;top:900px;font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;font-style:italic;font-size:62px;font-weight:400;color:#F4EFE6}
+.lat{position:absolute;left:84px;top:990px;font-family:Georgia,"Noto Serif","DejaVu Serif",serif;font-style:italic;font-size:40px;color:#F4EFE6}
+.lg{position:absolute;left:80px;bottom:120px;gap:40px;color:#F4EFE6}
+.foot{position:absolute;left:80px;right:80px;bottom:46px;display:flex;justify-content:space-between;font-size:24px;letter-spacing:6px;font-weight:600;color:#F4EFE6}
+
+</style>
+</head>
+<body>
+<div class="card">
+<!--probe|背景色 左上|#0E1A33|6|6-->
+<!--probe|背景色 右上|#0E1A33|1073|6-->
+<svg class="ridge" width="1080" height="760" viewBox="0 0 1080 760"><circle cx="840" cy="250" r="190" fill="#F4EFE6" fill-opacity=".05"/><path d="M0 760 L0 520 Q180 380 330 470 T620 410 T1080 330 L1080 760 Z" fill="#F4EFE6" fill-opacity=".045"/><path d="M0 760 L0 620 Q220 520 420 600 T1080 520 L1080 760 Z" fill="#F4EFE6" fill-opacity=".05"/></svg>
+<div class="top"><span>封面　示範</span><span>EDITORIAL</span></div>
+<div class="name">超大標題加斜體襯線風</div>
+<h1 data-v="#F4EFE6" data-k="超大標題字色">先寫給<br>明天的<br>自己看</h1>
+<div class="it" data-v="#F4EFE6" data-k="斜體襯線點綴">短短三行就夠</div>
+<div class="lat">Three lines are enough</div>
+<div class="lg "><div class="lgi"><i class="sw" data-k="色票 深藍底" data-v="#0E1A33" data-m="mode" style="background:#0E1A33;border:2px solid #F4EFE6;"></i><span>深藍底<br><b>#0E1A33</b></span></div><div class="lgi"><i class="sw" data-k="色票 暖象牙字" data-v="#F4EFE6" data-m="mode" style="background:#F4EFE6;border:2px solid #F4EFE6;"></i><span>暖象牙字<br><b>#F4EFE6</b></span></div></div>
+<div class="foot"><span>示範卡</span><span>01／01</span></div>
+
+</div>
+</body>
+</html>
