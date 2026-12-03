@@ -3,9 +3,13 @@
 歡迎用 Issue 或 Pull Request 補充風格、修正錯誤或改善提示詞。
 
 ## 新增一種風格
-1. 在 `styles/graphic-cards.md` 照現有格式新增一張風格卡：名稱、特徵（版面、配色、字體、節奏）、適用場景。
-2. 在 `prompts/graphic-cards.md` 補一則可直接貼給 Codex 的原創生圖提示詞，文案與角色必須原創。
-3. 看不到或查不到的就寫「查不到」，不要編造。
+風格資料集中在 `data/styles.json`，README 縮圖表、風格文件、提示詞文件與依類型索引都由它產生。
+
+1. 在 `data/styles.json` 的 `styles` 末尾加一筆，照相鄰條目填欄位：名稱、版面、配色、字體、節奏、適用場景、提示詞、樣張檔名與說明、色票（palette）和四個標籤。標籤值要在檔案開頭的 `tags` 清單內。看不到或查不到的就寫「查不到」，不要編造。提示詞的文案與角色必須原創。
+2. 把樣張放進 `html/`、`samples-html/`（jpg）、`samples-html/png/`、`thumbs/`。樣張頁碼寫成 `NN／風格總數`，圖例用 `色票 角色` 的格式，色碼要和 palette 一致。
+3. 執行 `python3 scripts/build.py` 重新產生文件，再執行 `python3 scripts/check.py` 檢查，兩個都過再送出。不要直接改產生的文件（`README.md` 的表格、`styles/`、`prompts/`、`docs/`），改 `data/styles.json`；固定文字在 `data/templates/`。
+
+風格總數變動時，所有樣張的頁碼分母都要跟著改並重新產圖，`check.py` 會列出沒改到的。色票像素檢查需要 Pillow（`pip install pillow`）。
 
 ## 內容規則
 - 只放文字描述與原創提示詞，不上傳別人的圖片或截圖。
