@@ -20,14 +20,6 @@
 
 ---
 
-## 靈感來源（只列 GitHub 與官方網站）
+## 字型
 
-以下是 2026-12-02 前後實際開啟過的相近專案，用於說明定位差異，不是要複製它們的圖。社群貼文連結不放在本檔。
-
-- [xhs-prompt-library](https://github.com/gaoren7716-lab/xhs-prompt-library)
-- [huashu-design](https://github.com/alchaincyf/huashu-design)
-- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-- [awesome-gemini-visual-gems](https://github.com/AIwork4me/awesome-gemini-visual-gems)
-- [AI-Visual-Prompt-Cookbook](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook)
-- [lets-social](https://github.com/letswritetw/lets-social)
 - 字型：[Huninn（Google Fonts）](https://fonts.google.com/specimen/Huninn)
