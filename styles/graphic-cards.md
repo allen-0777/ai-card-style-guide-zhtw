@@ -1127,6 +1127,12 @@
 
 ---
 
+## 建議字體
+
+做圖卡時可另外參考本目錄整理的免費開源字型與中英搭配。那是整理者建議，不是替上面任何一種現有風格指定「官方用字」。完整名稱、授權核對與官方來源見 [建議字體](../docs/suggested-fonts.md)。本目錄不附上字型檔。
+
+---
+
 ## 字型
 
 - 字型：[Huninn（Google Fonts）](https://fonts.google.com/specimen/Huninn)

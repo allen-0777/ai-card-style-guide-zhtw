@@ -8,6 +8,7 @@
   4. 色票：資料檔的 palette 與 HTML 圖例一致；每個色碼在 PNG 裡至少有 20 個完全相同的像素
   5. 產生的文件沒有過期（重新產生後與現有檔案相同）
   6. 掃描 email、token、社群連結、絕對路徑
+  7. 建議字體資料（data/fonts.json）：必要欄位、搭配引用存在的字型、官方來源為 http(s) 連結；repo 內不可有字型檔
 
 用法：python3 scripts/check.py            全部檢查（色票檢查需要 Pillow）
       python3 scripts/check.py --no-image 略過色票像素檢查
@@ -212,6 +213,64 @@ def check_docs_fresh(data):
             err("%02d 索引連結的錨點 #%s 在風格文件找不到" % (s["id"], a))
 
 
+FONT_BIN_EXT = {".ttf", ".otf", ".woff", ".woff2", ".eot", ".ttc"}
+FONT_REQUIRED = ("id", "name_zh", "name_en", "category", "suggested_use",
+                 "source_page", "weights_official", "license")
+LICENSE_REQUIRED = ("name", "checked_on", "official_source", "official_says")
+PAIRING_REQUIRED = ("id", "name", "zh_font", "en_font", "suggested_use")
+
+
+def check_fonts(fonts):
+    for k in ("updated", "source_note", "pairing_principle", "license_common",
+              "fonts", "pairings"):
+        if k not in fonts:
+            err("fonts.json 缺欄位 %s" % k)
+    items = fonts.get("fonts") or []
+    pairings = fonts.get("pairings") or []
+    ids = [f.get("id") for f in items]
+    if len(ids) != len(set(ids)):
+        err("fonts.json 有重複的字型 id")
+    if len(items) < 1:
+        err("fonts.json 沒有字型")
+    for i, f in enumerate(items, 1):
+        for k in FONT_REQUIRED:
+            if not f.get(k):
+                err("字型第 %d 筆缺欄位 %s" % (i, k))
+        page = f.get("source_page", "")
+        if page and not page.startswith("https://"):
+            err("字型 %s 的 source_page 不是 https 連結" % f.get("id"))
+        for u in f.get("also_pages") or []:
+            if not u.startswith("https://"):
+                err("字型 %s 的 also_pages 含非 https 連結" % f.get("id"))
+        lic = f.get("license") or {}
+        for k in LICENSE_REQUIRED:
+            if not lic.get(k):
+                err("字型 %s 的 license 缺 %s" % (f.get("id"), k))
+        if not lic.get("official_says") or lic.get("official_says") == "查不到":
+            notes.append("提示：字型 %s 的官方授權寫成「查不到」或空白" % f.get("id"))
+    pids = [p.get("id") for p in pairings]
+    if pids != list(range(1, len(pairings) + 1)):
+        err("fonts.json 搭配編號應為 1 到 %d" % len(pairings))
+    for p in pairings:
+        for k in PAIRING_REQUIRED:
+            if k not in p or p[k] in (None,):
+                err("搭配 %s 缺欄位 %s" % (p.get("id"), k))
+        for key in ("zh_font", "en_font"):
+            if p.get(key) not in ids:
+                err("搭配 %s 的 %s=%r 不在字型清單" % (p.get("id"), key, p.get(key)))
+    # 不把字型檔放進 repo
+    skipped = {".git"}
+    found_bin = []
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or any(part in skipped for part in path.relative_to(ROOT).parts):
+            continue
+        if path.suffix.lower() in FONT_BIN_EXT:
+            found_bin.append(path.relative_to(ROOT).as_posix())
+    for rel in found_bin:
+        err("不應把字型檔放進 repo：%s" % rel)
+    notes.append("建議字體：%d 套字型、%d 組搭配" % (len(items), len(pairings)))
+
+
 # ---------- 掃描 ----------
 def pat(*parts):
     return re.compile("".join(parts))
@@ -259,11 +318,13 @@ def check_scan():
 def main(argv):
     use_image = "--no-image" not in argv
     data = build.load()
+    fonts = build.load_fonts()
     total = check_structure(data)
     check_files(data)
     check_labels(data, total)
     check_palette(data, use_image)
     check_docs_fresh(data)
+    check_fonts(fonts)
     check_scan()
     nsample = sum(len(s["samples"]) for s in data["styles"])
     print("風格 %d 種，樣張 %d 張" % (total, nsample))

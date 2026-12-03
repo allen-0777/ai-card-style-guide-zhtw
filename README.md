@@ -7,6 +7,7 @@
 | 檔案 | 說明 |
 |---|---|
 | [styles/graphic-cards.md](styles/graphic-cards.md) | 各風格的版面、配色、字體、適用場景 |
+| [docs/suggested-fonts.md](docs/suggested-fonts.md) | 建議字體與 8 組中英搭配（授權以官方頁為準） |
 | [prompts/graphic-cards.md](prompts/graphic-cards.md) | 原創生圖提示詞與風格對照表 |
 | [samples-html/](samples-html/)、[html/](html/) | HTML/CSS 版樣張（01 至 102，其中 16、21、45 各有兩張，56 是一組三張連圖，65 是一組四張）與原始檔，色碼與文件一致 |
 | [samples/](samples/) | AI 生成版樣張（僅 01 至 22），色彩與文件色碼會有些微落差 |
@@ -207,9 +208,47 @@
 </tr>
 </table>
 
+## 建議字體
+
+做圖卡、封面或影片字幕時，可參考下列免費開源字型與中英搭配。這是整理者建議，不是替本目錄既有風格指定「官方用字」。完整授權說明與核對來源見 [建議字體](docs/suggested-fonts.md)。
+
+整理自 yangmicky 在 Threads 公開發布的「8 套免費字型」清單，以及後續「8 組中英字型搭配」。本目錄只收錄名稱、用途與搭配，不轉載社群貼文連結，也不附上字型檔或貼文截圖。授權與下載以各字型官方頁為準。
+
+多數可在 [Google Fonts](https://fonts.google.com/) 免費下載；霞鶩文楷與 jf open 粉圓的來源貼文指向 GitHub，兩者目前也已上架 Google Fonts。
+
+搭配原則：中文負責氣氛，英文補一句；中文若用粗字，英文就細一點。
+
+### 8 套字型
+
+| 名稱 | 類型 | 建議用途 | 來源 |
+|---|---|---|---|
+| 思源黑體（Noto Sans TC） | 黑體／無襯線 | 圖卡內文、App 介面 | [官方頁](https://fonts.google.com/noto/specimen/Noto+Sans+TC) |
+| 思源宋體（Noto Serif TC） | 明體／有襯線 | 長文章、有質感的標題 | [官方頁](https://fonts.google.com/noto/specimen/Noto+Serif+TC) |
+| 霞鶩文楷（LXGW WenKai TC） | 楷體／手寫感 | 引言、溫暖的一句話 | [官方頁](https://github.com/lxgw/LxgwWenkaiTC)、[其他官方頁](https://fonts.google.com/specimen/LXGW+WenKai+TC) |
+| jf open 粉圓（jf open huninn） | 圓體／可愛 | 提示文字、親子和生活 | [官方頁](https://github.com/justfont/open-huninn-font)、[其他官方頁](https://fonts.google.com/specimen/Huninn) |
+| Zen 丸ゴシック（Zen Maru Gothic） | 圓黑體 | 日文標題、柔和畫面 | [官方頁](https://fonts.google.com/specimen/Zen+Maru+Gothic) |
+| しっぽり明朝（Shippori Mincho） | 明朝／有襯線 | 日文長句、文學感封面 | [官方頁](https://fonts.google.com/specimen/Shippori+Mincho) |
+| Bebas Neue | 窄體展示用／無襯線 | 大標題、數字 | [官方頁](https://fonts.google.com/specimen/Bebas+Neue) |
+| Poppins | 幾何無襯線 | 英文小標、按鈕、品牌名 | [官方頁](https://fonts.google.com/specimen/Poppins) |
+
+### 8 組中英搭配
+
+| 名稱 | 中文 | 英文 | 建議用途 |
+|---|---|---|---|
+| 科技感 | 思源黑體（Noto Sans TC） Black | Poppins SemiBold | App 介面、教學圖卡 |
+| 數字大標 | 思源黑體（Noto Sans TC） Black | Bebas Neue Regular | 封面大數字、數據圖卡 |
+| 文青 | 思源宋體（Noto Serif TC） Bold | Poppins Light | 長文封面、讀書心得 |
+| 手寫溫度 | 霞鶩文楷（LXGW WenKai TC） | Poppins Italic | 引言、日記、晚安文 |
+| 可愛 | jf open 粉圓（jf open huninn） | Poppins Bold | 提示文字、親子和生活 |
+| 電影感 | 思源宋體（Noto Serif TC） Black | Bebas Neue Regular | 片名、海報、影片封面 |
+| 日文文學 | しっぽり明朝（Shippori Mincho） | Poppins Light | 日文書摘、旅行文 |
+| 日文可愛 | Zen 丸ゴシック（Zen Maru Gothic） | Poppins SemiBold | 日文標題、柔和畫面 |
+
+本目錄不附上字型檔。文件內容以 CC BY 4.0 授權；字型本身授權以各官方頁為準（本次核對皆為 SIL OFL 1.1），與本目錄授權分開。
+
 ## 如何使用
 
-選一種風格，照風格卡片的版面、配色、字體，搭配提示詞用自己的內容重做。色碼請以文件或 HTML 版為準。
+選一種風格，照風格卡片的版面、配色、字體，搭配提示詞用自己的內容重做。色碼請以文件或 HTML 版為準。需要搭配免費開源字型時，見上方「建議字體」。
 
 ## 限制
 
@@ -220,3 +259,4 @@
 ## 授權
 
 文件內容以 [CC BY 4.0](LICENSE) 授權，請標示出處（Allen Chan）。
+收錄的字型本身授權與本目錄分開，以各官方頁為準；本目錄不附上字型檔。

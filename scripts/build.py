@@ -2,10 +2,11 @@
 """由 data/styles.json 產生文件。
 
 產生的檔案：
-  README.md                  （樣張縮圖表與數量）
+  README.md                  （樣張縮圖表與數量、建議字體摘要）
   styles/graphic-cards.md    （風格文件）
   prompts/graphic-cards.md   （提示詞與風格對照表）
   docs/index-by-tag.md       （依類型索引）
+  docs/suggested-fonts.md    （建議字體與中英搭配，來自 data/fonts.json）
 
 用法：python3 scripts/build.py          寫入檔案
       python3 scripts/build.py --stdout 只檢查能不能產生，不寫檔
@@ -18,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "styles.json"
+FONTS_DATA = ROOT / "data" / "fonts.json"
 TPL = ROOT / "data" / "templates"
 
 # 風格文件表格列的欄位名稱（資料檔欄位 -> 文件中的列名）
@@ -42,6 +44,27 @@ STYLES_DOC = "styles/graphic-cards.md"
 def load():
     with open(DATA, encoding="utf-8") as f:
         return json.load(f)
+
+
+def load_fonts():
+    with open(FONTS_DATA, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def font_by_id(fonts, fid):
+    for item in fonts["fonts"]:
+        if item["id"] == fid:
+            return item
+    raise KeyError("找不到字型 id：%s" % fid)
+
+
+def font_label(item, weight=""):
+    name = item["name_zh"]
+    if item["name_en"] and item["name_en"] != item["name_zh"]:
+        name = "%s（%s）" % (item["name_zh"], item["name_en"])
+    if weight:
+        name += " " + weight
+    return name
 
 
 def read_tpl(name):
@@ -82,8 +105,101 @@ def gallery(data):
     return "<table>\n" + "".join(rows) + "</table>\n"
 
 
-def build_readme(data):
-    text = read_tpl("readme.md").replace("{{gallery}}", gallery(data))
+def build_fonts_section(fonts):
+    """README 的建議字體摘要。"""
+    lines = [
+        "## 建議字體\n\n",
+        "做圖卡、封面或影片字幕時，可參考下列免費開源字型與中英搭配。",
+        "這是整理者建議，不是替本目錄既有風格指定「官方用字」。",
+        "完整授權說明與核對來源見 [建議字體](docs/suggested-fonts.md)。\n\n",
+        fonts["source_note"] + "\n\n",
+        ("多數可在 [Google Fonts](%s) 免費下載；霞鶩文楷與 jf open 粉圓的來源貼文指向 GitHub，兩者目前也已上架 Google Fonts。\n\n"
+         % fonts["google_fonts_home"]) if fonts.get("google_fonts_home") else "",
+        "搭配原則：" + fonts["pairing_principle"] + "\n\n",
+        "### 8 套字型\n\n",
+        "| 名稱 | 類型 | 建議用途 | 來源 |\n|---|---|---|---|\n",
+    ]
+    for item in fonts["fonts"]:
+        src = "[官方頁](%s)" % item["source_page"]
+        also = item.get("also_pages") or []
+        if also:
+            src += "、" + "、".join("[其他官方頁](%s)" % u for u in also)
+        lines.append("| %s | %s | %s | %s |\n" % (
+            font_label(item), item["category"], item["suggested_use"], src))
+    lines += [
+        "\n### 8 組中英搭配\n\n",
+        "| 名稱 | 中文 | 英文 | 建議用途 |\n|---|---|---|---|\n",
+    ]
+    for p in fonts["pairings"]:
+        zh = font_label(font_by_id(fonts, p["zh_font"]), p.get("zh_weight") or "")
+        en = font_label(font_by_id(fonts, p["en_font"]), p.get("en_weight") or "")
+        lines.append("| %s | %s | %s | %s |\n" % (
+            p["name"], zh, en, p["suggested_use"]))
+    lines.append(
+        "\n本目錄不附上字型檔。文件內容以 CC BY 4.0 授權；字型本身授權以各官方頁為準"
+        "（本次核對皆為 SIL OFL 1.1），與本目錄授權分開。\n"
+    )
+    return "".join(lines)
+
+
+def build_fonts_doc(fonts):
+    """完整建議字體頁。"""
+    out = [
+        "# 建議字體\n\n",
+        "本檔由 `scripts/build.py` 依 `data/fonts.json` 產生，請改資料檔，不要直接改這個檔。\n\n",
+        "這是整理者建議的免費開源字型與中英搭配，方便做圖卡、封面與影片字幕時參考。",
+        "不是替本目錄既有風格指定「官方用字」，實際選字請依畫面氣氛自行判斷，",
+        "並以各字型官方授權為準。本目錄不附上字型檔，也不轉載社群貼文連結或截圖。\n\n",
+        "## 來源與原則\n\n",
+        fonts["source_note"] + "\n\n",
+        "搭配原則：" + fonts["pairing_principle"] + "\n\n",
+        ("多數可在 [Google Fonts](%s) 免費下載；霞鶩文楷與 jf open 粉圓的來源貼文指向 GitHub，兩者目前也已上架 Google Fonts。\n\n"
+         % fonts["google_fonts_home"]) if fonts.get("google_fonts_home") else "",
+        "中文標題可用較粗的字重，英文再補一行較細的字。請用自己的文案，不要照搬他人範例句。\n\n",
+        "## 授權說明\n\n",
+        fonts["license_common"] + "\n\n",
+        "核對日期：%s。\n\n" % fonts["updated"],
+        "## 8 套字型\n\n",
+    ]
+    for item in fonts["fonts"]:
+        title = font_label(item)
+        out.append("### %s\n\n" % title)
+        out.append("| 項目 | 內容 |\n|---|---|\n")
+        out.append("| 類型 | %s |\n" % item["category"])
+        out.append("| 建議用途 | %s |\n" % item["suggested_use"])
+        if item.get("weights_in_source"):
+            w = "、".join(item["weights_in_source"])
+            if item.get("weights_in_source_note"):
+                w += "（%s）" % item["weights_in_source_note"]
+            out.append("| 來源貼文列出的字重 | %s |\n" % w)
+        out.append("| 官方字重（核對時） | %s |\n" % item["weights_official"])
+        pages = [item["source_page"]] + list(item.get("also_pages") or [])
+        out.append("| 官方來源 | %s |\n" % "、".join("[%s](%s)" % (u, u) for u in pages))
+        lic = item["license"]
+        out.append("| 授權 | %s |\n" % lic["name"])
+        out.append("| 核對日期 | %s |\n" % lic["checked_on"])
+        out.append("| 官方怎麼寫 | %s |\n" % lic["official_says"])
+        out.append("\n")
+    out += [
+        "## 8 組中英搭配\n\n",
+        "來源貼文為每組標了建議用途；各張圖沒有個別下載連結，下載請用上一節官方頁。",
+        "來源亦寫這些搭配所用字型皆為 SIL OFL，仍以各官方頁為準。\n\n",
+        "| 名稱 | 中文 | 英文 | 建議用途 | 備註 |\n|---|---|---|---|---|\n",
+    ]
+    for p in fonts["pairings"]:
+        zh = font_label(font_by_id(fonts, p["zh_font"]), p.get("zh_weight") or "")
+        en = font_label(font_by_id(fonts, p["en_font"]), p.get("en_weight") or "")
+        note = p.get("en_weight_note") or p.get("note") or ""
+        out.append("| %s | %s | %s | %s | %s |\n" % (
+            p["name"], zh, en, p["suggested_use"], note))
+    out.append("\n")
+    return "".join(out)
+
+
+def build_readme(data, fonts):
+    text = (read_tpl("readme.md")
+            .replace("{{gallery}}", gallery(data))
+            .replace("{{fonts_section}}", build_fonts_section(fonts)))
     return fill(text, data)
 
 
@@ -184,18 +300,22 @@ def build_index(data):
     return "".join(out).rstrip("\n") + "\n"
 
 
-def outputs(data):
+def outputs(data, fonts=None):
+    if fonts is None:
+        fonts = load_fonts()
     return {
-        "README.md": build_readme(data),
+        "README.md": build_readme(data, fonts),
         STYLES_DOC: build_styles(data),
         "prompts/graphic-cards.md": build_prompts(data),
         "docs/index-by-tag.md": build_index(data),
+        "docs/suggested-fonts.md": build_fonts_doc(fonts),
     }
 
 
 def main(argv):
     data = load()
-    outs = outputs(data)
+    fonts = load_fonts()
+    outs = outputs(data, fonts)
     if "--stdout" in argv:
         for name, text in outs.items():
             print("%s: %d 行" % (name, text.count("\n")))

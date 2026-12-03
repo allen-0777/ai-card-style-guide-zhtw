@@ -2,3 +2,11 @@
 *.swp
 __pycache__/
 *.pyc
+
+# 字型檔不進 repo，只保留名稱與官方連結
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
+*.ttc
